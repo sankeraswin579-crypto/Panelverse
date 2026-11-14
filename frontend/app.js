@@ -211,7 +211,7 @@ async function toggleSaved(type,id){
 }
 
 function openCharacter(id){
-  const p=state.characters.find(x=>x.id===id);
+  const p=(state.characterVersions||[]).find(x=>x.id===id)||state.characters.find(x=>x.id===id);
   if(!p)return;
 
   $('#detail-universe').textContent=p.universe.toUpperCase();
@@ -223,18 +223,46 @@ function openCharacter(id){
   $('#detail-identity').textContent=p.identity;
   $('#detail-summary').textContent=p.summary;
 
-  $('#detail-powers').innerHTML=p.powers.map(x=>`<span class="tag">${esc(x)}</span>`).join('');
-  $('#detail-connections').innerHTML=p.connections.map(x=>`<span class="tag">${esc(x)}</span>`).join('');
+  const record=p;
+  const powers=record.powers||[];
+  $('#detail-powers').innerHTML=powers.map(x=>`<span class="tag">${esc(x)}</span>`).join('')||'<span class="tracker-hint">No ability data recorded.</span>';
+  $('#detail-facts').innerHTML=[['Publisher',record.publisher||record.universe],['Occupation',record.occupation||'Not recorded'],['Species',record.species||'Not recorded'],['Personality',record.personality||'Not recorded']].map(([label,value])=>`<div class="profile-fact"><small>${esc(label)}</small><span>${esc(value)}</span></div>`).join('');
+  $('#detail-power-breakdown').innerHTML=(record.attributes||[]).map(attribute=>`<div class="power-meter"><span>${esc(attribute.label)}</span><b>${attribute.rating===null?'Unverified':esc(String(attribute.rating))}</b><small>${esc(attribute.note||'No sourced rating available.')}</small></div>`).join('')||'<div class="power-empty">Attribute ratings have not been verified for this continuity.</div>';
+  $('#detail-strengths').innerHTML=[['Strengths',record.strengths||[]],['Weaknesses',record.weaknesses||[]],['Equipment',record.equipment||[]]].map(([label,items])=>`<div class="profile-fact"><small>${esc(label)}</small><span>${items.length?items.map(esc).join(' · '):'Not recorded'}</span></div>`).join('');
+  const relationships=record.relationships||[];
+  $('#detail-connections').innerHTML=relationships.map(link=>{
+    const target=state.characters.find(character=>character.id===link.characterId||character.name.toLowerCase()===String(link.name).toLowerCase());
+    return `<button class="relationship-chip" ${target?`data-open-character="${esc(target.id)}"`:''} ${target?'':'disabled'}><small>${esc(link.type||'Connection')}</small><b>${esc(link.name)}</b>${link.continuity?`<span>${esc(link.continuity)}</span>`:''}</button>`;
+  }).join('')||`<div class="chip-row">${(record.connections||[]).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>`;
+  const baseRecord=state.characters.find(character=>character.id===(record.baseId||record.id))||record;
+  $('#detail-versions').innerHTML=(baseRecord.versions||[]).map(version=>`<article class="version-card"><div><small>${esc(version.medium||'Version')} · ${esc(version.continuity||'Continuity not specified')}</small><h3>${esc(version.name)}</h3><p>${esc(version.summary||'Version-specific details have not been added.')}</p></div>${version.actor?`<span>${esc(version.actorLabel||'Portrayed by')}: ${esc(version.actor)}</span>`:''}<button class="save-inline" data-open-character="${esc(version.id)}">Open version</button></article>`).join('')||'<div class="power-empty">Separate continuity records have not been added for this character.</div>';
+  $('#detail-appearances').innerHTML=(record.appearances||[]).map(item=>`<article class="appearance-card"><small>${esc(item.type||'Appearance')} · ${esc(String(item.year||'Year unknown'))}</small><b>${esc(item.title)}</b>${item.role?`<span>${esc(item.role)}</span>`:''}</article>`).join('')||'<div class="power-empty">Linked appearance records are not available yet.</div>';
+  document.querySelectorAll('[data-profile-tab]').forEach(tab=>tab.classList.toggle('active',tab.dataset.profileTab==='overview'));
+  document.querySelectorAll('[data-profile-panel]').forEach(panel=>panel.classList.toggle('active',panel.dataset.profilePanel==='overview'));
+  $('#detail-groups').innerHTML=(record.groupAffiliations||[]).map(x=>`<span class="tag">${esc(x)}</span>`).join('');
 
-  $('#detail-first').textContent=p.firstAppearance;
-  $('#detail-link').href=p.publisherUrl;
+  $('#detail-first').textContent=record.firstAppearance||'Not recorded';
+  const publisherLink=$('#detail-link');
+  publisherLink.href=record.publisherUrl||'#';
+  publisherLink.hidden=!record.publisherUrl;
 
-  const saved=state.shelf.some(x=>x.itemType==='character'&&x.itemId===p.id);
+  const saved=state.shelf.some(x=>x.itemType==='character'&&x.itemId===(p.baseId||p.id));
 
   $('#detail-save').textContent=saved?'▣ Saved to shelf':'＋ Save to shelf';
-  $('#detail-save').dataset.person=p.id;
+  $('#detail-save').dataset.person=p.baseId||p.id;
   $('#character-dialog').showModal();
 }
+
+document.addEventListener('click',event=>{
+  const tab=event.target.closest('[data-profile-tab]');
+  if(tab){
+    document.querySelectorAll('[data-profile-tab]').forEach(item=>item.classList.toggle('active',item===tab));
+    document.querySelectorAll('[data-profile-panel]').forEach(panel=>panel.classList.toggle('active',panel.dataset.profilePanel===tab.dataset.profileTab));
+    return;
+  }
+  const relationship=event.target.closest('[data-open-character]');
+  if(relationship?.dataset.openCharacter)openCharacter(relationship.dataset.openCharacter);
+});
 
 async function askGuide(question){
   const q=question.trim();
@@ -287,6 +315,7 @@ async function init(){
     ]);
 
     state.characters=a.data;
+    state.characterVersions=a.versions||[];
     state.comics=b.data;
     state.paths=c.data;
     state.adaptations=d.data;
@@ -1014,6 +1043,17 @@ function renderScreen(){
     :'<div class="loading">No titles match these filters.</div>';
 }
 
+function renderAnimation(){
+  const universe=$('#animation-universe-filter')?.value||'All';
+  const medium=$('#animation-medium-filter')?.value||'All formats';
+  const rows=state.movies.filter(item=>(item.animated===true||item.medium==='Animation'||(item.genres||[]).includes('Animation'))&&
+    (universe==='All'||item.universe===universe)&&
+    (medium==='All formats'||item.medium===medium)&&matches(item));
+  $('#animation-grid').innerHTML=rows.length
+    ?rows.map(screenCard).join('')
+    :'<div class="loading">No animated superhero productions match these filters yet.</div>';
+}
+
 function storylineCard(item){
   const characters=(item.characters||[])
     .map(id=>state.characters.find(p=>p.id===id))
@@ -1108,10 +1148,12 @@ showPage=function(id){
   if(id==='dashboard')renderReadingInsights();
 
   if(id==='screen')renderScreen();
+  if(id==='animation')renderAnimation();
   if(id==='storylines')renderStorylines();
 
   const labels={
-    screen:'Movies & series',
+    screen:'Live-action adaptations',
+    animation:'Animation explorer',
     storylines:'Storyline explorer'
   };
 
@@ -1185,6 +1227,9 @@ $('#screen-sort').addEventListener('change',e=>{
   state.screenSort=e.target.value;
   renderScreen();
 });
+
+$('#animation-universe-filter')?.addEventListener('change',renderAnimation);
+$('#animation-medium-filter')?.addEventListener('change',renderAnimation);
 
 $('#storyline-universe-filter').addEventListener('change',e=>{
   state.storylineUniverse=e.target.value;
@@ -1649,18 +1694,19 @@ function setupCharacterCompare(){
 
   if(!left||!right)return;
 
-  const options=state.characters
-    .map(p=>`<option value="${esc(p.id)}">${esc(p.name)} · ${esc(p.universe)}</option>`)
+  const compareRecords=[...state.characters,...(state.characterVersions||[])];
+  const options=compareRecords
+    .map(p=>`<option value="${esc(p.id)}">${esc(p.name)} · ${esc(p.continuity||p.universe)}</option>`)
     .join('');
 
   left.innerHTML=options;
   right.innerHTML=options;
 
-  left.value=state.characters.some(p=>p.id==='spider-man')
+  left.value=compareRecords.some(p=>p.id==='spider-man')
     ?'spider-man'
     :state.characters[0]?.id||'';
 
-  right.value=state.characters.some(p=>p.id==='batman')
+  right.value=compareRecords.some(p=>p.id==='batman')
     ?'batman'
     :state.characters[1]?.id||'';
 
@@ -1671,8 +1717,9 @@ function setupCharacterCompare(){
 }
 
 function renderCharacterCompare(){
-  const a=state.characters.find(p=>p.id===$('#compare-left').value);
-  const b=state.characters.find(p=>p.id===$('#compare-right').value);
+  const records=[...state.characters,...(state.characterVersions||[])];
+  const a=records.find(p=>p.id===$('#compare-left').value);
+  const b=records.find(p=>p.id===$('#compare-right').value);
 
   if(!a||!b)return;
 
@@ -1681,17 +1728,21 @@ function renderCharacterCompare(){
     ['Role',p=>p.kind],
     ['Identity',p=>p.identity],
     ['First appearance',p=>p.firstAppearance],
-    ['Affiliations',p=>(p.groupAffiliations||[]).join(' · ')],
-    ['Allies & connections',p=>(p.connections||[]).join(' · ')],
-    ['Powers & skills',p=>(p.powers||[]).join(' · ')]
+    ['Continuity',p=>p.continuity||'Primary catalog record'],
+    ['Affiliations',p=>(p.groupAffiliations||[]).join(' · ')||'Not recorded'],
+    ['Powers & skills',p=>(p.powers||[]).join(' · ')||'Not recorded'],
+    ['Strengths',p=>(p.strengths||[]).join(' · ')||'Not recorded'],
+    ['Weaknesses',p=>(p.weaknesses||[]).join(' · ')||'Not recorded'],
+    ['Equipment',p=>(p.equipment||[]).join(' · ')||'Not recorded'],
+    ['Appearances',p=>(p.appearances||[]).map(x=>x.title).join(' · ')||'Not linked']
   ];
 
-  const shared=a.powers.filter(x=>b.powers.includes(x));
+  const shared=(a.powers||[]).filter(x=>(b.powers||[]).includes(x));
 
   $('#compare-result').innerHTML=`
     <div class="compare-shared">
       <small>SHARED ABILITIES</small>
-      <span>${shared.length?shared.map(x=>esc(x)).join(' · '):'Different strengths, different approaches'}</span>
+      <span>${shared.length?shared.map(x=>esc(x)).join(' · '):'No shared listed abilities. Comparison does not determine a canon winner.'}</span>
     </div>
     <div class="compare-table">
       <div class="compare-header">

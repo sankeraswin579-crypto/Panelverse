@@ -1,0 +1,157 @@
+[
+  {
+    "baseId": "spider-man",
+    "continuity": "Earth-616",
+    "medium": "Comics",
+    "actor": null,
+    "id": "spider-man-616",
+    "name": "Peter Parker",
+    "identity": "Peter Parker",
+    "universe": "Marvel",
+    "kind": "Hero",
+    "summary": "Mainstream Marvel comics incarnation. This record does not assert numerical power rankings.",
+    "powers": [],
+    "connections": [
+      "Mary Jane Watson",
+      "Aunt May",
+      "The Avengers"
+    ],
+    "groupAffiliations": [
+      "Mary Jane Watson",
+      "Aunt May"
+    ],
+    "publisherUrl": "https://www.marvel.com/characters/spider-man-peter-parker",
+    "firstAppearance": "Amazing Fantasy #15 (1962)",
+    "attributes": [],
+    "strengths": [],
+    "weaknesses": [],
+    "equipment": [],
+    "relationships": [],
+    "appearances": [],
+    "versions": []
+  },
+  {
+    "baseId": "spider-man",
+    "continuity": "Raimi films",
+    "medium": "Live action",
+    "actor": "Tobey Maguire",
+    "id": "spider-man-film-2002",
+    "name": "Peter Parker",
+    "identity": "Peter Parker",
+    "universe": "Marvel",
+    "kind": "Hero",
+    "summary": "Film portrayal in the 2002 Spider-Man continuity.",
+    "powers": [],
+    "connections": [
+      "Mary Jane Watson",
+      "Aunt May",
+      "The Avengers"
+    ],
+    "groupAffiliations": [
+      "Mary Jane Watson",
+      "Aunt May"
+    ],
+    "publisherUrl": "https://www.marvel.com/characters/spider-man-peter-parker",
+    "firstAppearance": "Amazing Fantasy #15 (1962)",
+    "attributes": [],
+    "strengths": [],
+    "weaknesses": [],
+    "equipment": [],
+    "relationships": [],
+    "appearances": [],
+    "versions": []
+  },
+  {
+    "baseId": "spider-man",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Live action",
+    "actor": "Tom Holland",
+    "id": "spider-man-mcu",
+    "name": "Peter Parker",
+    "identity": "Peter Parker",
+    "universe": "Marvel",
+    "kind": "Hero",
+    "summary": "Film portrayal in the Marvel Cinematic Universe.",
+    "powers": [],
+    "connections": [
+      "Mary Jane Watson",
+      "Aunt May",
+      "The Avengers"
+    ],
+    "groupAffiliations": [
+      "Mary Jane Watson",
+      "Aunt May"
+    ],
+    "publisherUrl": "https://www.marvel.com/characters/spider-man-peter-parker",
+    "firstAppearance": "Amazing Fantasy #15 (1962)",
+    "attributes": [],
+    "strengths": [],
+    "weaknesses": [],
+    "equipment": [],
+    "relationships": [],
+    "appearances": [],
+    "versions": []
+  },
+  {
+    "baseId": "batman",
+    "continuity": "Prime Earth / mainline comics",
+    "medium": "Comics",
+    "actor": null,
+    "id": "batman-prime-earth",
+    "name": "Bruce Wayne",
+    "identity": "Bruce Wayne",
+    "universe": "DC",
+    "kind": "Hero",
+    "summary": "Mainline comic incarnation; traits vary by era and story.",
+    "powers": [],
+    "connections": [
+      "Alfred Pennyworth",
+      "Robin",
+      "Commissioner Gordon"
+    ],
+    "groupAffiliations": [
+      "Alfred Pennyworth",
+      "Robin"
+    ],
+    "publisherUrl": "https://www.dc.com/characters/batman",
+    "firstAppearance": "Detective Comics #27 (1939)",
+    "attributes": [],
+    "strengths": [],
+    "weaknesses": [],
+    "equipment": [],
+    "relationships": [],
+    "appearances": [],
+    "versions": []
+  },
+  {
+    "baseId": "batman",
+    "continuity": "DC animated film: Year One",
+    "medium": "Animated film",
+    "actor": null,
+    "id": "batman-year-one-animated",
+    "name": "Bruce Wayne",
+    "identity": "Bruce Wayne",
+    "universe": "DC",
+    "kind": "Hero",
+    "summary": "Animated portrayal in Batman: Year One (2011).",
+    "powers": [],
+    "connections": [
+      "Alfred Pennyworth",
+      "Robin",
+      "Commissioner Gordon"
+    ],
+    "groupAffiliations": [
+      "Alfred Pennyworth",
+      "Robin"
+    ],
+    "publisherUrl": "https://www.dc.com/characters/batman",
+    "firstAppearance": "Detective Comics #27 (1939)",
+    "attributes": [],
+    "strengths": [],
+    "weaknesses": [],
+    "equipment": [],
+    "relationships": [],
+    "appearances": [],
+    "versions": []
+  }
+]

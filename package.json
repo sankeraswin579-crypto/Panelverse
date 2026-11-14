@@ -7,6 +7,7 @@
     "start": "node backend/server.js",
     "dev": "node --watch backend/server.js",
     "check": "node --check backend/server.js && node --check backend/tmdb-auth.js && node --check frontend/app.js && node --check frontend/discovery.js && node --check frontend/login.js && node --check backend/test/tmdb-auth.test.js",
+    "test": "node --test backend/test/*.test.js",
     "android:debug": "node scripts/run-gradle.js :app:assembleDebug",
     "android:bundle": "node scripts/run-gradle.js :app:bundlePlayRelease",
     "android:preflight": "node scripts/android-preflight.js",

@@ -257,8 +257,11 @@ async function searchTMDB(query) {
   const { response } = requestResult;
 
   if (response.status === 401 || response.status === 403) {
+    const firstRejection = !tmdbCredentialsRejected;
     tmdbCredentialsRejected = true;
-    console.warn('TMDB authentication was rejected. Check TMDB_READ_ACCESS_TOKEN or TMDB_API_KEY in the deployed server environment. Artwork fallbacks remain enabled.');
+    if (firstRejection) {
+      console.warn('TMDB authentication was rejected. Check TMDB_READ_ACCESS_TOKEN or TMDB_API_KEY in the server environment. Artwork fallbacks remain enabled.');
+    }
     return { configured: false, results: [], authRejected: true };
   }
 
@@ -882,7 +885,7 @@ async function discoverEverything(query, kind) {
         : 'all';
     const searchWiki = ['all', 'characters', 'comics'].includes(kind);
     const searchScreen = ['all', 'screen'].includes(kind);
-    const searchBooks = ['all', 'comics'].includes(kind);
+    const searchBooks = false;
     const searchReferences = ['all', 'universe'].includes(kind);
 
     const [collectionsResult, wiki, wikidata, wikiTopics, wikidataTopics, tmdb, books] = await Promise.all([
@@ -1188,7 +1191,16 @@ async function catalogRows(key) {
     [key]
   );
 
-  return result.rows[0]?.data || [];
+  const rows = result.rows[0]?.data || [];
+
+  if (key === 'characters') {
+    const dbPath = path.join(DATA, 'db.json');
+    const bundled = JSON.parse(fs.readFileSync(dbPath, 'utf8')).characters || [];
+    const enrichments = new Map(bundled.map(person => [person.id, person]));
+    return rows.map(person => ({ ...person, ...(enrichments.get(person.id) || {}) }));
+  }
+
+  return rows;
 }
 
 
@@ -1984,14 +1996,32 @@ async function route(req, res) {
         rows = rows.filter(item => item.universe === universe);
       }
 
+      if (publicCollection === 'characters') {
+        const dbPath = path.join(DATA, 'db.json');
+        const intelligence = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
+        const enrichments = new Map((intelligence.characters || []).map(person => [person.id, person]));
+        rows = rows.map(person => ({ ...person, ...(enrichments.get(person.id) || {}) }));
+        if (clean(url.searchParams.get('kind'))) {
+          rows = rows.filter(person => person.kind === clean(url.searchParams.get('kind')));
+        }
+        if (clean(url.searchParams.get('power'))) {
+          const power = clean(url.searchParams.get('power')).toLowerCase();
+          rows = rows.filter(person => (person.powers || []).some(item => item.toLowerCase().includes(power)));
+        }
+      }
+
       if (query) {
         rows = rows.filter(item =>
           JSON.stringify(item).toLowerCase().includes(query)
         );
       }
 
+      const versions = publicCollection === 'characters'
+        ? JSON.parse(fs.readFileSync(path.join(DATA, 'character-versions.json'), 'utf8'))
+        : undefined;
       return send(res, 200, {
         data: rows,
+        ...(versions ? { versions } : {}),
         total: rows.length
       });
     }

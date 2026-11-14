@@ -11,9 +11,9 @@
   const typeLabels = {
     character: 'CHARACTER',
     comic: 'COMIC / BOOK',
-    film: 'FILM',
-    series: 'TV / SERIES',
-    person: 'ACTOR / CREATOR',
+    film: 'SUPERHERO FILM',
+    series: 'SUPERHERO SERIES',
+    person: 'CREATOR',
     team: 'TEAM',
     world: 'WORLD',
     event: 'EVENT',
@@ -52,7 +52,7 @@
   function renderResults() {
     results.innerHTML = currentResults.length
       ? currentResults.map(resultCard).join('')
-      : '<div class="discovery-empty">No matching results were found. Try a character, comic, actor, film, team, storyline or publisher.</div>';
+      : '<div class="discovery-empty">No matching superhero results were found. Try a character, comic, team, continuity or crossover event.</div>';
   }
   async function search() {
     const query = input.value.trim();
@@ -63,7 +63,7 @@
       input.focus();
       return;
     }
-    status.textContent = 'Searching the selected content types across public sources…';
+    status.textContent = 'Searching superhero catalog entries and related public references…';
     results.innerHTML = '';
     try {
       const response = await api(`/api/discover/comics?q=${encodeURIComponent(query)}&type=${encodeURIComponent(type)}`);

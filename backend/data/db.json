@@ -22,6 +22,30 @@
       "groupAffiliations": [
         "Mary Jane Watson",
         "Aunt May"
+      ],
+      "publisher": "Marvel Comics",
+      "occupation": "Photographer, scientist",
+      "species": "Human (altered by a radioactive spider bite)",
+      "personality": "Witty, resourceful, and guided by responsibility",
+      "strengths": ["Scientific problem solving", "Improvisation", "Resilience"],
+      "weaknesses": ["Human-level vulnerability", "Limited resources", "Personal obligations"],
+      "equipment": ["Web-shooters (version-dependent)"],
+      "relationships": [
+        {"type":"Family","name":"Aunt May","continuity":"Earth-616"},
+        {"type":"Ally","name":"Mary Jane Watson","continuity":"Earth-616"},
+        {"type":"Team member","name":"Avengers","continuity":"Earth-616"},
+        {"type":"Rival","name":"Green Goblin","characterId":"green-goblin","continuity":"Earth-616"}
+      ],
+      "appearances": [
+        {"type":"Comic","title":"Amazing Fantasy #15","year":1962,"role":"First appearance"},
+        {"type":"Film","title":"Spider-Man","year":2002,"role":"Peter Parker / Spider-Man"},
+        {"type":"Film","title":"Spider-Man: Far From Home","year":2019,"role":"Peter Parker / Spider-Man"}
+      ],
+      "attributes": [{"label":"Strength","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Speed","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Durability","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Intelligence","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Combat skills","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Energy projection","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Agility","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Stamina","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Defense","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Technology","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Magic","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Leadership","rating":null,"note":"No comparable, sourced canonical rating recorded."}],
+      "versions": [
+        {"id":"spider-man-616","name":"Peter Parker","medium":"Comics","continuity":"Earth-616","summary":"Mainstream Marvel comics incarnation. This record does not assert numerical power rankings."},
+        {"id":"spider-man-film-2002","name":"Peter Parker","medium":"Live action","continuity":"Raimi films","actor":"Tobey Maguire","summary":"Film portrayal in the 2002 Spider-Man continuity."},
+        {"id":"spider-man-mcu","name":"Peter Parker","medium":"Live action","continuity":"Marvel Cinematic Universe","actor":"Tom Holland","summary":"Film portrayal in the Marvel Cinematic Universe."}
       ]
     },
     {
@@ -70,6 +94,28 @@
       "groupAffiliations": [
         "Alfred Pennyworth",
         "Robin"
+      ],
+      "publisher": "DC Comics",
+      "occupation": "Detective, philanthropist",
+      "species": "Human",
+      "personality": "Driven, analytical, guarded, and disciplined",
+      "strengths": ["Detective work", "Preparation", "Martial arts training"],
+      "weaknesses": ["Human physiology", "Limited by available preparation", "Personal trauma"],
+      "equipment": ["Batsuit", "Utility belt", "Batmobile (varies by continuity)"],
+      "relationships": [
+        {"type":"Ally","name":"Alfred Pennyworth","continuity":"Core comics"},
+        {"type":"Mentor","name":"Robin","continuity":"Core comics; identity varies by era"},
+        {"type":"Enemy","name":"The Joker","characterId":"joker","continuity":"Core comics"},
+        {"type":"Teammate","name":"Justice League","continuity":"Core comics"}
+      ],
+      "appearances": [
+        {"type":"Comic","title":"Detective Comics #27","year":1939,"role":"First appearance"},
+        {"type":"Animated film","title":"Batman: Year One","year":2011,"role":"Bruce Wayne / Batman"}
+      ],
+      "attributes": [{"label":"Strength","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Speed","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Durability","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Intelligence","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Combat skills","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Energy projection","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Agility","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Stamina","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Defense","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Technology","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Magic","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Leadership","rating":null,"note":"No comparable, sourced canonical rating recorded."}],
+      "versions": [
+        {"id":"batman-prime-earth","name":"Bruce Wayne","medium":"Comics","continuity":"Prime Earth / mainline comics","summary":"Mainline comic incarnation; traits vary by era and story."},
+        {"id":"batman-year-one-animated","name":"Bruce Wayne","medium":"Animated film","continuity":"DC animated film: Year One","summary":"Animated portrayal in Batman: Year One (2011)."}
       ]
     },
     {
