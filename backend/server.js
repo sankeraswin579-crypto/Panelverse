@@ -1986,6 +1986,18 @@ async function route(req, res) {
     if (req.method === 'GET' && publicCollection) {
       let rows = await catalogRows(publicCollection);
 
+      if (publicCollection === 'comics' || publicCollection === 'movies') {
+        const bundled = JSON.parse(fs.readFileSync(path.join(DATA, 'db.json'), 'utf8'))[publicCollection] || [];
+        const additions = new Map(bundled.map(item => [item.id, item]));
+        rows = rows.map(item => ({ ...item, ...(additions.get(item.id) || {}) }));
+      }
+
+      if (publicCollection === 'comics' || publicCollection === 'movies') {
+        const bundled = JSON.parse(fs.readFileSync(path.join(DATA, 'db.json'), 'utf8'))[publicCollection] || [];
+        const additions = new Map(bundled.map(item => [item.id, item]));
+        rows = rows.map(item => ({ ...item, ...(additions.get(item.id) || {}) }));
+      }
+
         if (publicCollection === 'comics') rows = await enrichComicArtwork(rows);
         if (publicCollection === 'movies') rows = await enrichMovieArtwork(rows);
 
@@ -1996,17 +2008,44 @@ async function route(req, res) {
         rows = rows.filter(item => item.universe === universe);
       }
 
+      let versionRows;
       if (publicCollection === 'characters') {
         const dbPath = path.join(DATA, 'db.json');
         const intelligence = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
+        const expansion = JSON.parse(fs.readFileSync(path.join(DATA, 'characters-expansion.json'), 'utf8'));
+        const relationshipData = JSON.parse(fs.readFileSync(path.join(DATA, 'character-relationships.json'), 'utf8'));
+        versionRows = JSON.parse(fs.readFileSync(path.join(DATA, 'character-versions.json'), 'utf8'));
+        const versionGroups = new Map();
+        for (const version of versionRows) {
+          const list = versionGroups.get(version.baseId) || [];
+          list.push(version);
+          versionGroups.set(version.baseId, list);
+        }
+        const attributeNames = ['Strength','Speed','Durability','Intelligence','Combat','Energy projection','Agility','Stamina','Defense','Technology','Magic','Leadership'];
+        const knownIds = new Set(rows.map(person => person.id));
+        rows.push(...expansion.filter(person => !knownIds.has(person.id)));
         const enrichments = new Map((intelligence.characters || []).map(person => [person.id, person]));
-        rows = rows.map(person => ({ ...person, ...(enrichments.get(person.id) || {}) }));
+        const expansionById = new Map(expansion.map(person => [person.id, person]));
+        rows = rows.map(person => {
+          const bundled = enrichments.get(person.id) || {};
+          const additional = expansionById.get(person.id) || {};
+          return {
+            ...person,
+            ...bundled,
+            ...additional,
+            relationships: [...new Map([...(person.relationships || []), ...(bundled.relationships || []), ...(additional.relationships || []), ...(relationshipData[person.id] || [])].map(item => [`${item.type}|${item.name}|${item.continuity}`, item])).values()],
+            attributes: person.attributes || bundled.attributes || additional.attributes || attributeNames.map(label => ({ label, rating: null, verificationStatus: 'unverified', sourceUrl: null, note: 'No comparable source-backed rating is recorded.' })),
+            versions: versionGroups.get(person.id) || [],
+            sourceReferences: person.sourceReferences || bundled.sourceReferences || additional.sourceReferences || (person.publisherUrl ? [{ provider: 'Publisher', url: person.publisherUrl, verification: 'source-linked' }] : []),
+            dataProvenance: { provider: 'PanelVerse curated catalog', sourceUrl: person.publisherUrl || null, verificationStatus: person.sourceReferences?.length ? 'primary-source-linked' : 'source-linked', lastVerified: null, imageLicenseStatus: person.imageAsset?.licenseStatus || 'unverified' }
+          };
+        });
         if (clean(url.searchParams.get('kind'))) {
           rows = rows.filter(person => person.kind === clean(url.searchParams.get('kind')));
         }
         if (clean(url.searchParams.get('power'))) {
           const power = clean(url.searchParams.get('power')).toLowerCase();
-          rows = rows.filter(person => (person.powers || []).some(item => item.toLowerCase().includes(power)));
+          rows = rows.filter(person => [...(person.powers || []), ...(person.abilities || [])].some(item => item.toLowerCase().includes(power)));
         }
       }
 
@@ -2016,9 +2055,7 @@ async function route(req, res) {
         );
       }
 
-      const versions = publicCollection === 'characters'
-        ? JSON.parse(fs.readFileSync(path.join(DATA, 'character-versions.json'), 'utf8'))
-        : undefined;
+      const versions = publicCollection === 'characters' ? versionRows : undefined;
       return send(res, 200, {
         data: rows,
         ...(versions ? { versions } : {}),

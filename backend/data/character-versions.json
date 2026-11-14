@@ -153,5 +153,2468 @@
     "relationships": [],
     "appearances": [],
     "versions": []
+  },
+  {
+    "baseId": "spider-man",
+    "id": "spider-man-spider-man-2002",
+    "name": "Peter Parker",
+    "continuity": "Raimi films",
+    "medium": "Film",
+    "summary": "Spider-Man adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Spider-Man",
+        "year": 2002,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/Spider-Man",
+        "role": "Character linked to catalog title",
+        "continuity": "Raimi films"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/Spider-Man"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Peter Parker",
+    "firstAppearance": "Amazing Fantasy #15 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/spider-man-peter-parker",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "spider-man",
+    "id": "spider-man-spider-man-far-from-home",
+    "name": "Peter Parker",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Spider-Man: Far From Home adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Spider-Man: Far From Home",
+        "year": 2019,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/spider-man-far-from-home",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/spider-man-far-from-home"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Peter Parker",
+    "firstAppearance": "Amazing Fantasy #15 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/spider-man-peter-parker",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "spider-man",
+    "id": "spider-man-avengers-infinity-war",
+    "name": "Peter Parker",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Infinity War adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-infinity-war",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-infinity-war"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Peter Parker",
+    "firstAppearance": "Amazing Fantasy #15 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/spider-man-peter-parker",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "spider-man",
+    "id": "spider-man-avengers-endgame",
+    "name": "Peter Parker",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Endgame adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-endgame",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-endgame"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Peter Parker",
+    "firstAppearance": "Amazing Fantasy #15 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/spider-man-peter-parker",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "storm",
+    "id": "storm-comics-main",
+    "name": "Ororo Munroe",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A weather manipulator and one of the X-Men’s defining leaders.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Giant-Size X-Men #1 (1975)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/storm",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Ororo Munroe",
+    "firstAppearance": "Giant-Size X-Men #1 (1975)",
+    "publisherUrl": "https://www.marvel.com/characters/storm",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "batman",
+    "id": "batman-justice-league-2017",
+    "name": "Bruce Wayne",
+    "continuity": "DC films",
+    "medium": "Film",
+    "summary": "Justice League adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Justice League",
+        "year": 2017,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/justice-league-2017",
+        "role": "Character linked to catalog title",
+        "continuity": "DC films"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/justice-league-2017"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Bruce Wayne",
+    "firstAppearance": "Detective Comics #27 (1939)",
+    "publisherUrl": "https://www.dc.com/characters/batman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "batman",
+    "id": "batman-batman-year-one-2011",
+    "name": "Bruce Wayne",
+    "continuity": "DC animated film",
+    "medium": "Animation",
+    "summary": "Batman: Year One adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Animation",
+        "title": "Batman: Year One",
+        "year": 2011,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/batman-year-one-2011",
+        "role": "Character linked to catalog title",
+        "continuity": "DC animated film"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/batman-year-one-2011"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Bruce Wayne",
+    "firstAppearance": "Detective Comics #27 (1939)",
+    "publisherUrl": "https://www.dc.com/characters/batman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "wonder-woman",
+    "id": "wonder-woman-comics-main",
+    "name": "Diana of Themyscira",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "An Amazon warrior and ambassador for peace, compassion, and truth.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "All Star Comics #8 (1941)",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/wonder-woman",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Diana of Themyscira",
+    "firstAppearance": "All Star Comics #8 (1941)",
+    "publisherUrl": "https://www.dc.com/characters/wonder-woman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "wonder-woman",
+    "id": "wonder-woman-wonder-woman-2017",
+    "name": "Diana of Themyscira",
+    "continuity": "DC films",
+    "medium": "Film",
+    "summary": "Wonder Woman adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Wonder Woman",
+        "year": 2017,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/wonder-woman-2017",
+        "role": "Character linked to catalog title",
+        "continuity": "DC films"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/wonder-woman-2017"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Diana of Themyscira",
+    "firstAppearance": "All Star Comics #8 (1941)",
+    "publisherUrl": "https://www.dc.com/characters/wonder-woman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "wonder-woman",
+    "id": "wonder-woman-justice-league-2017",
+    "name": "Diana of Themyscira",
+    "continuity": "DC films",
+    "medium": "Film",
+    "summary": "Justice League adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Justice League",
+        "year": 2017,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/justice-league-2017",
+        "role": "Character linked to catalog title",
+        "continuity": "DC films"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/justice-league-2017"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Diana of Themyscira",
+    "firstAppearance": "All Star Comics #8 (1941)",
+    "publisherUrl": "https://www.dc.com/characters/wonder-woman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "invincible",
+    "id": "invincible-comics-main",
+    "name": "Mark Grayson",
+    "continuity": "Independent comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A young hero figuring out what legacy means in a vast universe.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Invincible #1 (2003)",
+        "year": null,
+        "sourceUrl": "https://imagecomics.com/comics/series/invincible",
+        "role": "Source appearance",
+        "continuity": "Independent comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "Independent",
+    "kind": "Hero",
+    "identity": "Mark Grayson",
+    "firstAppearance": "Invincible #1 (2003)",
+    "publisherUrl": "https://imagecomics.com/comics/series/invincible",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "invincible",
+    "id": "invincible-invincible-season-1",
+    "name": "Mark Grayson",
+    "continuity": "Animated series",
+    "medium": "Animation",
+    "summary": "Invincible · Season 1 adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Animation",
+        "title": "Invincible · Season 1",
+        "year": 2021,
+        "imageUrl": null,
+        "sourceUrl": "https://www.primevideo.com/detail/0K677J96WQ96K6UY6BL15O70CO",
+        "role": "Character linked to catalog title",
+        "continuity": "Animated series"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.primevideo.com/detail/0K677J96WQ96K6UY6BL15O70CO"
+      }
+    ],
+    "universe": "Independent",
+    "kind": "Hero",
+    "identity": "Mark Grayson",
+    "firstAppearance": "Invincible #1 (2003)",
+    "publisherUrl": "https://imagecomics.com/comics/series/invincible",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "hellboy",
+    "id": "hellboy-comics-main",
+    "name": "Anung Un Rama",
+    "continuity": "Independent comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A paranormal investigator with a stubbornly human heart.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "San Diego Comic-Con Comics #2 (1993)",
+        "year": null,
+        "sourceUrl": "https://www.darkhorse.com/Comics/91-435/Hellboy-Seed-of-Destruction-1",
+        "role": "Source appearance",
+        "continuity": "Independent comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "Independent",
+    "kind": "Hero",
+    "identity": "Anung Un Rama",
+    "firstAppearance": "San Diego Comic-Con Comics #2 (1993)",
+    "publisherUrl": "https://www.darkhorse.com/Comics/91-435/Hellboy-Seed-of-Destruction-1",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "joker",
+    "id": "joker-comics-main",
+    "name": "Unknown",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Gotham chaos agent and enduring nemesis of Batman.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Batman #1 (1940)",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/the-joker",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "DC",
+    "kind": "Villain",
+    "identity": "Unknown",
+    "firstAppearance": "Batman #1 (1940)",
+    "publisherUrl": "https://www.dc.com/characters/the-joker",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "joker",
+    "id": "joker-joker-2019",
+    "name": "Unknown",
+    "continuity": "Standalone",
+    "medium": "Film",
+    "summary": "Joker adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Joker",
+        "year": 2019,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/joker-2019",
+        "role": "Character linked to catalog title",
+        "continuity": "Standalone"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/joker-2019"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Villain",
+    "identity": "Unknown",
+    "firstAppearance": "Batman #1 (1940)",
+    "publisherUrl": "https://www.dc.com/characters/the-joker",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "joker",
+    "id": "joker-batman-year-one-2011",
+    "name": "Unknown",
+    "continuity": "DC animated film",
+    "medium": "Animation",
+    "summary": "Batman: Year One adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Animation",
+        "title": "Batman: Year One",
+        "year": 2011,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/batman-year-one-2011",
+        "role": "Character linked to catalog title",
+        "continuity": "DC animated film"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/batman-year-one-2011"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Villain",
+    "identity": "Unknown",
+    "firstAppearance": "Batman #1 (1940)",
+    "publisherUrl": "https://www.dc.com/characters/the-joker",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "thanos",
+    "id": "thanos-comics-main",
+    "name": "Thanos",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "The Mad Titan pursues limitless power and threatens the wider Marvel Universe.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Iron Man #55 (1973)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/thanos/in-comics",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "Marvel",
+    "kind": "Villain",
+    "identity": "Thanos",
+    "firstAppearance": "Iron Man #55 (1973)",
+    "publisherUrl": "https://www.marvel.com/characters/thanos/in-comics",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "thanos",
+    "id": "thanos-avengers-infinity-war",
+    "name": "Thanos",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Infinity War adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-infinity-war",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-infinity-war"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Villain",
+    "identity": "Thanos",
+    "firstAppearance": "Iron Man #55 (1973)",
+    "publisherUrl": "https://www.marvel.com/characters/thanos/in-comics",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "thanos",
+    "id": "thanos-avengers-endgame",
+    "name": "Thanos",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Endgame adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-endgame",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-endgame"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Villain",
+    "identity": "Thanos",
+    "firstAppearance": "Iron Man #55 (1973)",
+    "publisherUrl": "https://www.marvel.com/characters/thanos/in-comics",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "superman",
+    "id": "superman-comics-main",
+    "name": "Clark Kent",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "The last survivor of Krypton, raised on Earth and guided by compassion and hope.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Action Comics #1 (1938)",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/superman",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Clark Kent",
+    "firstAppearance": "Action Comics #1 (1938)",
+    "publisherUrl": "https://www.dc.com/characters/superman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "superman",
+    "id": "superman-justice-league-2017",
+    "name": "Clark Kent",
+    "continuity": "DC films",
+    "medium": "Film",
+    "summary": "Justice League adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Justice League",
+        "year": 2017,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/justice-league-2017",
+        "role": "Character linked to catalog title",
+        "continuity": "DC films"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/justice-league-2017"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Clark Kent",
+    "firstAppearance": "Action Comics #1 (1938)",
+    "publisherUrl": "https://www.dc.com/characters/superman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "superman",
+    "id": "superman-superman-2025",
+    "name": "Clark Kent",
+    "continuity": "DC Universe",
+    "medium": "Film",
+    "summary": "Superman adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Superman",
+        "year": 2025,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/superman-2025",
+        "role": "Character linked to catalog title",
+        "continuity": "DC Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/superman-2025"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Clark Kent",
+    "firstAppearance": "Action Comics #1 (1938)",
+    "publisherUrl": "https://www.dc.com/characters/superman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "black-panther",
+    "id": "black-panther-comics-main",
+    "name": "T Challa",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Wakanda protector, combining leadership, skill, and advanced technology.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Fantastic Four #52 (1966)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/comics/discover/460/black-panther",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "T Challa",
+    "firstAppearance": "Fantastic Four #52 (1966)",
+    "publisherUrl": "https://www.marvel.com/comics/discover/460/black-panther",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "captain-america",
+    "id": "captain-america-comics-main",
+    "name": "Steve Rogers",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A decorated super-soldier who stands for courage, service, and teamwork.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Captain America Comics #1 (1941)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/captain-america-steve-rogers",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Steve Rogers",
+    "firstAppearance": "Captain America Comics #1 (1941)",
+    "publisherUrl": "https://www.marvel.com/characters/captain-america-steve-rogers",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "captain-america",
+    "id": "captain-america-avengers-infinity-war",
+    "name": "Steve Rogers",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Infinity War adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-infinity-war",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-infinity-war"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Steve Rogers",
+    "firstAppearance": "Captain America Comics #1 (1941)",
+    "publisherUrl": "https://www.marvel.com/characters/captain-america-steve-rogers",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "captain-america",
+    "id": "captain-america-avengers-endgame",
+    "name": "Steve Rogers",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Endgame adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-endgame",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-endgame"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Steve Rogers",
+    "firstAppearance": "Captain America Comics #1 (1941)",
+    "publisherUrl": "https://www.marvel.com/characters/captain-america-steve-rogers",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "miles-morales",
+    "id": "miles-morales-comics-main",
+    "name": "Miles Morales",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A Brooklyn teenager who carries the Spider-Man legacy in his own way.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Ultimate Fallout #4 (2011)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/spider-man-miles-morales/in-comics/profile",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Miles Morales",
+    "firstAppearance": "Ultimate Fallout #4 (2011)",
+    "publisherUrl": "https://www.marvel.com/characters/spider-man-miles-morales/in-comics/profile",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "flash",
+    "id": "flash-comics-main",
+    "name": "Barry Allen",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A Central City hero whose connection to the Speed Force reaches across time and dimensions.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Flash Comics #1 (1940)",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/the-flash",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Barry Allen",
+    "firstAppearance": "Flash Comics #1 (1940)",
+    "publisherUrl": "https://www.dc.com/characters/the-flash",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "flash",
+    "id": "flash-justice-league-2017",
+    "name": "Barry Allen",
+    "continuity": "DC films",
+    "medium": "Film",
+    "summary": "Justice League adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Justice League",
+        "year": 2017,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/justice-league-2017",
+        "role": "Character linked to catalog title",
+        "continuity": "DC films"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/justice-league-2017"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Barry Allen",
+    "firstAppearance": "Flash Comics #1 (1940)",
+    "publisherUrl": "https://www.dc.com/characters/the-flash",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "green-goblin",
+    "id": "green-goblin-comics-main",
+    "name": "Norman Osborn",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A brilliant inventor and a personal adversary of Spider-Man.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "The Amazing Spider-Man #14 (1964)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/green-goblin-norman-osborn/in-comics/profile",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "Marvel",
+    "kind": "Villain",
+    "identity": "Norman Osborn",
+    "firstAppearance": "The Amazing Spider-Man #14 (1964)",
+    "publisherUrl": "https://www.marvel.com/characters/green-goblin-norman-osborn/in-comics/profile",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "lex-luthor",
+    "id": "lex-luthor-comics-main",
+    "name": "Lex Luthor",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A brilliant industrialist whose ambition and rivalry make him a persistent threat to Superman.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Action Comics #23 (1940)",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/lex-luthor",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "DC",
+    "kind": "Villain",
+    "identity": "Lex Luthor",
+    "firstAppearance": "Action Comics #23 (1940)",
+    "publisherUrl": "https://www.dc.com/characters/lex-luthor",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "darkseid",
+    "id": "darkseid-comics-main",
+    "name": "Uxas",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "The ruler of Apokolips seeks absolute control across worlds and realities.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "1970 (Jimmy Olsen #134)",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/darkseid",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      null
+    ],
+    "universe": "DC",
+    "kind": "Villain",
+    "identity": "Uxas",
+    "firstAppearance": "1970 (Jimmy Olsen #134)",
+    "publisherUrl": "https://www.dc.com/characters/darkseid",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "iron-man",
+    "id": "iron-man-comics-main",
+    "name": "Tony Stark",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Inventor Tony Stark operates powered armor as Iron Man.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Tales of Suspense #39 (1963)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/iron-man-tony-stark",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Marvel",
+        "url": "https://www.marvel.com/characters/iron-man-tony-stark",
+        "verification": "primary-source"
+      },
+      {
+        "provider": "Marvel Comics",
+        "url": "https://www.marvel.com/comics/issue/11280/tales_of_suspense_1959_39",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Tony Stark",
+    "firstAppearance": "Tales of Suspense #39 (1963)",
+    "publisherUrl": "https://www.marvel.com/characters/iron-man-tony-stark",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "iron-man",
+    "id": "iron-man-ant-man-quantumania",
+    "name": "Tony Stark",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Ant-Man and The Wasp: Quantumania adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Ant-Man and The Wasp: Quantumania",
+        "year": 2023,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/antman",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/antman"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Tony Stark",
+    "firstAppearance": "Tales of Suspense #39 (1963)",
+    "publisherUrl": "https://www.marvel.com/characters/iron-man-tony-stark",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "iron-man",
+    "id": "iron-man-avengers-infinity-war",
+    "name": "Tony Stark",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Infinity War adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-infinity-war",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-infinity-war"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Tony Stark",
+    "firstAppearance": "Tales of Suspense #39 (1963)",
+    "publisherUrl": "https://www.marvel.com/characters/iron-man-tony-stark",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "iron-man",
+    "id": "iron-man-avengers-endgame",
+    "name": "Tony Stark",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Endgame adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-endgame",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-endgame"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Tony Stark",
+    "firstAppearance": "Tales of Suspense #39 (1963)",
+    "publisherUrl": "https://www.marvel.com/characters/iron-man-tony-stark",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "thor",
+    "id": "thor-comics-main",
+    "name": "Thor Odinson",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "The Marvel comics character Thor is an Asgardian hero associated with thunder and Mjolnir.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Journey into Mystery #83 (1962)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/thor-thor-odinson",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Marvel",
+        "url": "https://www.marvel.com/characters/thor-thor-odinson",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Thor Odinson",
+    "firstAppearance": "Journey into Mystery #83 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/thor-thor-odinson",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "thor",
+    "id": "thor-avengers-infinity-war",
+    "name": "Thor Odinson",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Infinity War adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-infinity-war",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-infinity-war"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Thor Odinson",
+    "firstAppearance": "Journey into Mystery #83 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/thor-thor-odinson",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "thor",
+    "id": "thor-avengers-endgame",
+    "name": "Thor Odinson",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Endgame adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-endgame",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-endgame"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Thor Odinson",
+    "firstAppearance": "Journey into Mystery #83 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/thor-thor-odinson",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "hulk",
+    "id": "hulk-comics-main",
+    "name": "Bruce Banner",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Scientist Bruce Banner transforms into the Hulk after exposure to gamma radiation; personality and control vary across stories.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "The Incredible Hulk #1 (1962)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/hulk-bruce-banner",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Marvel",
+        "url": "https://www.marvel.com/characters/hulk-bruce-banner",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Bruce Banner",
+    "firstAppearance": "The Incredible Hulk #1 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/hulk-bruce-banner",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "hulk",
+    "id": "hulk-avengers-infinity-war",
+    "name": "Bruce Banner",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Infinity War adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-infinity-war",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-infinity-war"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Bruce Banner",
+    "firstAppearance": "The Incredible Hulk #1 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/hulk-bruce-banner",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "hulk",
+    "id": "hulk-avengers-endgame",
+    "name": "Bruce Banner",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Endgame adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-endgame",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-endgame"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Bruce Banner",
+    "firstAppearance": "The Incredible Hulk #1 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/hulk-bruce-banner",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "black-widow",
+    "id": "black-widow-comics-main",
+    "name": "Natasha Romanoff",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Natasha Romanoff is a highly trained spy and longtime Marvel hero; details vary among comic and screen continuities.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Tales of Suspense #52 (1964)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/black-widow-natasha-romanoff",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Marvel",
+        "url": "https://www.marvel.com/characters/black-widow-natasha-romanoff",
+        "verification": "primary-source"
+      },
+      {
+        "provider": "Marvel Comics",
+        "url": "https://share.marvel.com/comics/discover/291/avenging-women",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Natasha Romanoff",
+    "firstAppearance": "Tales of Suspense #52 (1964)",
+    "publisherUrl": "https://www.marvel.com/characters/black-widow-natasha-romanoff",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "black-widow",
+    "id": "black-widow-avengers-infinity-war",
+    "name": "Natasha Romanoff",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Infinity War adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-infinity-war",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-infinity-war"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Natasha Romanoff",
+    "firstAppearance": "Tales of Suspense #52 (1964)",
+    "publisherUrl": "https://www.marvel.com/characters/black-widow-natasha-romanoff",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "black-widow",
+    "id": "black-widow-avengers-endgame",
+    "name": "Natasha Romanoff",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Endgame adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-endgame",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-endgame"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Natasha Romanoff",
+    "firstAppearance": "Tales of Suspense #52 (1964)",
+    "publisherUrl": "https://www.marvel.com/characters/black-widow-natasha-romanoff",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "wolverine",
+    "id": "wolverine-comics-main",
+    "name": "James Howlett (commonly known as Logan)",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A mutant associated with a regenerative healing factor, heightened senses, and retractable claws; history differs by continuity.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "The Incredible Hulk #180 (cameo, 1974); #181 (full appearance)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/wolverine-james-howlett",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Marvel",
+        "url": "https://www.marvel.com/characters/wolverine-james-howlett",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "James Howlett (commonly known as Logan)",
+    "firstAppearance": "The Incredible Hulk #180 (cameo, 1974); #181 (full appearance)",
+    "publisherUrl": "https://www.marvel.com/characters/wolverine-james-howlett",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "deadpool",
+    "id": "deadpool-comics-main",
+    "name": "Wade Wilson",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Wade Wilson is a mercenary antihero known for dark humor; characterization and healing vary by story.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "The New Mutants #98 (1991)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/deadpool-wade-wilson",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Marvel",
+        "url": "https://www.marvel.com/characters/deadpool-wade-wilson",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Antihero",
+    "identity": "Wade Wilson",
+    "firstAppearance": "The New Mutants #98 (1991)",
+    "publisherUrl": "https://www.marvel.com/characters/deadpool-wade-wilson",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "doctor-strange",
+    "id": "doctor-strange-comics-main",
+    "name": "Stephen Strange",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Former surgeon Stephen Strange studies the mystic arts and protects Earth from supernatural threats.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Strange Tales #110 (1963)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/doctor-strange-stephen-strange",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Marvel",
+        "url": "https://www.marvel.com/characters/doctor-strange-stephen-strange",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Stephen Strange",
+    "firstAppearance": "Strange Tales #110 (1963)",
+    "publisherUrl": "https://www.marvel.com/characters/doctor-strange-stephen-strange",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "doctor-strange",
+    "id": "doctor-strange-avengers-infinity-war",
+    "name": "Stephen Strange",
+    "continuity": "Marvel Cinematic Universe",
+    "medium": "Film",
+    "summary": "Avengers: Infinity War adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "imageUrl": null,
+        "sourceUrl": "https://www.marvel.com/movies/avengers-infinity-war",
+        "role": "Character linked to catalog title",
+        "continuity": "Marvel Cinematic Universe"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.marvel.com/movies/avengers-infinity-war"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Hero",
+    "identity": "Stephen Strange",
+    "firstAppearance": "Strange Tales #110 (1963)",
+    "publisherUrl": "https://www.marvel.com/characters/doctor-strange-stephen-strange",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "loki",
+    "id": "loki-comics-main",
+    "name": "Loki Laufeyson (identity and origin vary by continuity)",
+    "continuity": "Marvel comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "A Marvel character associated with sorcery, schemes, and conflict with Thor; alignment shifts across stories.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Journey into Mystery #85 (1962)",
+        "year": null,
+        "sourceUrl": "https://www.marvel.com/characters/loki",
+        "role": "Source appearance",
+        "continuity": "Marvel comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Marvel",
+        "url": "https://www.marvel.com/characters/loki/",
+        "verification": "primary-source"
+      },
+      {
+        "provider": "Marvel Comics",
+        "url": "https://share.marvel.com/comics/discover/1048/odin",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "Marvel",
+    "kind": "Villain",
+    "identity": "Loki Laufeyson (identity and origin vary by continuity)",
+    "firstAppearance": "Journey into Mystery #85 (1962)",
+    "publisherUrl": "https://www.marvel.com/characters/loki",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "aquaman",
+    "id": "aquaman-comics-main",
+    "name": "Arthur Curry",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Arthur Curry is the monarch of Atlantis and a founding Justice League hero in many DC continuities.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "More Fun Comics #73 (1941)",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/aquaman",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "DC",
+        "url": "https://www.dc.com/characters/aquaman",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Arthur Curry",
+    "firstAppearance": "More Fun Comics #73 (1941)",
+    "publisherUrl": "https://www.dc.com/characters/aquaman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "aquaman",
+    "id": "aquaman-justice-league-2017",
+    "name": "Arthur Curry",
+    "continuity": "DC films",
+    "medium": "Film",
+    "summary": "Justice League adaptation record linked from the PanelVerse catalog.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Film",
+        "title": "Justice League",
+        "year": 2017,
+        "imageUrl": null,
+        "sourceUrl": "https://www.dc.com/movies/justice-league-2017",
+        "role": "Character linked to catalog title",
+        "continuity": "DC films"
+      }
+    ],
+    "imageReference": {
+      "provider": "No image asset recorded",
+      "licenseStatus": "none",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "Catalog",
+        "verification": "source-linked",
+        "url": "https://www.dc.com/movies/justice-league-2017"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Arthur Curry",
+    "firstAppearance": "More Fun Comics #73 (1941)",
+    "publisherUrl": "https://www.dc.com/characters/aquaman",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "green-lantern",
+    "id": "green-lantern-comics-main",
+    "name": "Multiple characters have held the mantle; version must be specified",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Green Lantern is a mantle held by multiple characters; this profile represents the mantle and does not merge bearer-specific histories.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Showcase #22 (1959) introduced Hal Jordan as Green Lantern",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/green-lantern",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "DC",
+        "url": "https://www.dc.com/characters/green-lantern-corps",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Multiple characters have held the mantle; version must be specified",
+    "firstAppearance": "Showcase #22 (1959) introduced Hal Jordan as Green Lantern",
+    "publisherUrl": "https://www.dc.com/characters/green-lantern",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "nightwing",
+    "id": "nightwing-comics-main",
+    "name": "Dick Grayson",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Dick Grayson moved from his Robin identity to become Nightwing; details of the mantle differ among continuities.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "As Nightwing: Tales of the Teen Titans #43 (1984)",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/nightwing",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "DC",
+        "url": "https://www.dc.com/characters/nightwing",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Hero",
+    "identity": "Dick Grayson",
+    "firstAppearance": "As Nightwing: Tales of the Teen Titans #43 (1984)",
+    "publisherUrl": "https://www.dc.com/characters/nightwing",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
+  },
+  {
+    "baseId": "harley-quinn",
+    "id": "harley-quinn-comics-main",
+    "name": "Harleen Quinzel",
+    "continuity": "DC comics continuity (era-dependent)",
+    "medium": "Comics",
+    "summary": "Harleen Quinzel is a former psychiatrist whose role shifts among villain, antihero, and ally across DC continuities.",
+    "costume": null,
+    "powers": [],
+    "abilities": [],
+    "equipment": [],
+    "appearances": [
+      {
+        "format": "Comic",
+        "title": "Batman: The Animated Series episode ‘Joker’s Favor’ (1992); comics debut Batman Adventures #12 (1993)",
+        "year": null,
+        "sourceUrl": "https://www.dc.com/characters/harley-quinn",
+        "role": "Source appearance",
+        "continuity": "DC comics"
+      }
+    ],
+    "imageReference": {
+      "provider": "Approved artwork lookup",
+      "licenseStatus": "unverified",
+      "url": null
+    },
+    "sourceReferences": [
+      {
+        "provider": "DC",
+        "url": "https://www.dc.com/characters/harley-quinn",
+        "verification": "primary-source"
+      }
+    ],
+    "universe": "DC",
+    "kind": "Antihero",
+    "identity": "Harleen Quinzel",
+    "firstAppearance": "Batman: The Animated Series episode ‘Joker’s Favor’ (1992); comics debut Batman Adventures #12 (1993)",
+    "publisherUrl": "https://www.dc.com/characters/harley-quinn",
+    "connections": [],
+    "groupAffiliations": [],
+    "relationships": [],
+    "strengths": [],
+    "weaknesses": [],
+    "attributes": []
   }
 ]

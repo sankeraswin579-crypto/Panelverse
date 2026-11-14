@@ -217,7 +217,8 @@ function openCharacter(id){
   $('#detail-universe').textContent=p.universe.toUpperCase();
   $('#detail-monogram').textContent=initials(p.name);
   const detailArt=$('#detail-art-image');
-  if(detailArt){detailArt.src=p.imageUrl||'';detailArt.hidden=!p.imageUrl;}
+  const detailImage=p.imageUrl||p.imageReference?.url||p.imageAsset?.url||'';
+  if(detailArt){detailArt.src=detailImage;detailArt.hidden=!detailImage;}
   $('#detail-meta').textContent=`${p.universe.toUpperCase()} · ${p.kind.toUpperCase()}`;
   $('#detail-name').textContent=p.name;
   $('#detail-identity').textContent=p.identity;
@@ -228,6 +229,8 @@ function openCharacter(id){
   $('#detail-powers').innerHTML=powers.map(x=>`<span class="tag">${esc(x)}</span>`).join('')||'<span class="tracker-hint">No ability data recorded.</span>';
   $('#detail-facts').innerHTML=[['Publisher',record.publisher||record.universe],['Occupation',record.occupation||'Not recorded'],['Species',record.species||'Not recorded'],['Personality',record.personality||'Not recorded']].map(([label,value])=>`<div class="profile-fact"><small>${esc(label)}</small><span>${esc(value)}</span></div>`).join('');
   $('#detail-power-breakdown').innerHTML=(record.attributes||[]).map(attribute=>`<div class="power-meter"><span>${esc(attribute.label)}</span><b>${attribute.rating===null?'Unverified':esc(String(attribute.rating))}</b><small>${esc(attribute.note||'No sourced rating available.')}</small></div>`).join('')||'<div class="power-empty">Attribute ratings have not been verified for this continuity.</div>';
+  $('#detail-power-breakdown').insertAdjacentHTML('afterbegin',window.PanelVerseCharacterIntelligence.renderRadar(record.attributes||[]));
+  if(record.abilities?.length){$('#detail-power-breakdown').insertAdjacentHTML('beforeend',`<div class="ability-card-grid">${record.abilities.map(ability=>`<article class="ability-card"><small>ABILITY</small><b>${esc(ability)}</b><span>Descriptive catalog entry · no numerical rating assigned</span></article>`).join('')}</div>`);}
   $('#detail-strengths').innerHTML=[['Strengths',record.strengths||[]],['Weaknesses',record.weaknesses||[]],['Equipment',record.equipment||[]]].map(([label,items])=>`<div class="profile-fact"><small>${esc(label)}</small><span>${items.length?items.map(esc).join(' · '):'Not recorded'}</span></div>`).join('');
   const relationships=record.relationships||[];
   $('#detail-connections').innerHTML=relationships.map(link=>{
@@ -236,7 +239,16 @@ function openCharacter(id){
   }).join('')||`<div class="chip-row">${(record.connections||[]).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>`;
   const baseRecord=state.characters.find(character=>character.id===(record.baseId||record.id))||record;
   $('#detail-versions').innerHTML=(baseRecord.versions||[]).map(version=>`<article class="version-card"><div><small>${esc(version.medium||'Version')} · ${esc(version.continuity||'Continuity not specified')}</small><h3>${esc(version.name)}</h3><p>${esc(version.summary||'Version-specific details have not been added.')}</p></div>${version.actor?`<span>${esc(version.actorLabel||'Portrayed by')}: ${esc(version.actor)}</span>`:''}<button class="save-inline" data-open-character="${esc(version.id)}">Open version</button></article>`).join('')||'<div class="power-empty">Separate continuity records have not been added for this character.</div>';
-  $('#detail-appearances').innerHTML=(record.appearances||[]).map(item=>`<article class="appearance-card"><small>${esc(item.type||'Appearance')} · ${esc(String(item.year||'Year unknown'))}</small><b>${esc(item.title)}</b>${item.role?`<span>${esc(item.role)}</span>`:''}</article>`).join('')||'<div class="power-empty">Linked appearance records are not available yet.</div>';
+  const appearanceItems=[...(record.appearances||[]),...characterAppearances(record).map(item=>({type:item.category,title:item.title,year:item.year,role:'Linked from catalog appearance data',continuity:item.continuity,imageUrl:item.posterUrl||item.coverUrl,sourceUrl:item.publisherUrl}))];
+  const seenAppearances=new Set();
+  $('#detail-appearances').innerHTML=appearanceItems.filter(item=>{const key=`${item.type}:${item.title}:${item.year||''}`;if(seenAppearances.has(key))return false;seenAppearances.add(key);return true;}).map(item=>{
+    const href=item.sourceUrl||item.publisherUrl;
+    const image=item.imageUrl?`<img src="${esc(item.imageUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
+    const body=`${image}<small>${esc(item.type||'Appearance')} · ${esc(String(item.year||'Year unknown'))}${item.continuity?` · ${esc(item.continuity)}`:''}</small><b>${esc(item.title)}</b>${item.role?`<span>${esc(item.role)}</span>`:''}`;
+    return href?`<a class="appearance-card" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${body}<em>Open source ↗</em></a>`:`<article class="appearance-card">${body}</article>`;
+  }).join('')||'<div class="power-empty">Linked appearance records are not available yet.</div>';
+  const sourceRefs=record.sourceReferences||[];
+  if(sourceRefs.length){$('#detail-facts').insertAdjacentHTML('beforeend',`<div class="profile-source-list"><small>DATA SOURCES</small>${sourceRefs.map(source=>`<a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.provider||'Source reference')} ↗</a>`).join('')}<span>${esc(record.dataProvenance?.verificationStatus||'source-linked')} · last verified ${esc(record.dataProvenance?.lastVerified||'not recorded')}</span></div>`);}
   document.querySelectorAll('[data-profile-tab]').forEach(tab=>tab.classList.toggle('active',tab.dataset.profileTab==='overview'));
   document.querySelectorAll('[data-profile-panel]').forEach(panel=>panel.classList.toggle('active',panel.dataset.profilePanel==='overview'));
   $('#detail-groups').innerHTML=(record.groupAffiliations||[]).map(x=>`<span class="tag">${esc(x)}</span>`).join('');
@@ -261,6 +273,14 @@ document.addEventListener('click',event=>{
     return;
   }
   const relationship=event.target.closest('[data-open-character]');
+  const expand=event.target.closest('[data-graph-expand]');
+  if(expand){
+    event.preventDefault();
+    event.stopPropagation();
+    $('#graph-root').value=expand.dataset.graphExpand;
+    renderUniverseGraph();
+    return;
+  }
   if(relationship?.dataset.openCharacter)openCharacter(relationship.dataset.openCharacter);
 });
 
@@ -321,6 +341,7 @@ async function init(){
     state.adaptations=d.data;
     state.shelf=e.data;
     state.discoveries=f.data;
+    populateCharacterFilters();
 
     $('#character-count').textContent=state.characters.length;
     $('#stat-characters').textContent=state.characters.length;
@@ -329,6 +350,7 @@ async function init(){
 
     renderAll();
     setupCharacterCompare();
+    renderUniverseGraph();
 
     const names=state.characters.map(p=>p.name).filter(Boolean);
     api('/api/character-art?names='+encodeURIComponent(names.join('|')))
@@ -940,6 +962,11 @@ renderRecommendations();
 
 state.characterKind='All types';
 state.characterSort='name';
+state.characterPower='';
+state.characterTeam='';
+state.characterMedia='';
+state.characterContinuity='';
+state.characterVersion='';
 state.screenUniverse='All';
 state.screenMedium='All formats';
 state.screenSort='newest';
@@ -949,7 +976,12 @@ state.storylineSort='chronological';
 function renderCharacterDirectory(){
   let rows=state.characters.filter(p=>
     (state.universe==='All'||p.universe===state.universe)&&
-    (state.characterKind==='All types'||p.kind===state.characterKind)&&matches(p)
+    (state.characterKind==='All types'||p.kind===state.characterKind)&&
+    (!state.characterPower||characterHasPowerCategory(p,state.characterPower))&&
+    (!state.characterTeam||(p.groupAffiliations||[]).includes(state.characterTeam))&&
+    (!state.characterMedia||characterAppearances(p).some(item=>item.category===state.characterMedia))&&
+    (!state.characterContinuity||(p.versions||[]).some(version=>version.continuity===state.characterContinuity))&&
+    (!state.characterVersion||(p.versions||[]).some(version=>version.id===state.characterVersion))&&matches(p)
   );
 
   rows.sort((a,b)=>
@@ -967,6 +999,33 @@ function renderCharacterDirectory(){
     .slice(0,3)
     .map(card)
     .join('');
+}
+
+function characterAppearances(person){
+  const id=person.baseId||person.id;
+  if(person.baseId){
+    return (person.appearances||[]).map(item=>({...item,category:item.format||item.type||'Appearance'}));
+  }
+  const comics=state.comics.filter(item=>(item.characters||[]).includes(id)).map(item=>({...item,category:'Comic'}));
+  const screens=state.movies.filter(item=>(item.characters||[]).includes(id)).map(item=>({...item,category:(item.genres||[]).includes('Animation')?'Animation':item.medium==='Series'?'Series':'Film'}));
+  return [...comics,...screens];
+}
+
+function characterHasPowerCategory(person,category){
+  const text=[...(person.powers||[]),...(person.abilities||[])].join(' ').toLowerCase();
+  const terms={Strength:['strength','strong','physical power'],Speed:['speed','fast','agility','movement'],Durability:['durability','healing','resilience','invulnerable'],Intelligence:['intelligence','science','engineering','genius','tactical'],Combat:['combat','martial','fighting','weapon'], 'Energy projection':['energy','blast','beam','lightning','repulsor'],Agility:['agility','acrobat','reflex','mobility'],Stamina:['stamina','endurance'],Defense:['defense','shield','armor','force field'],Technology:['technology','armor','gadget','engineering','ring'],Magic:['magic','sorcery','mystic','spell'],Leadership:['leadership','leader','strategy']};
+  return (terms[category]||[category.toLowerCase()]).some(term=>text.includes(term));
+}
+
+function populateCharacterFilters(){
+  const powerOptions=['Strength','Speed','Durability','Intelligence','Combat','Energy projection','Agility','Stamina','Defense','Technology','Magic','Leadership'];
+  const teams=[...new Set(state.characters.flatMap(person=>person.groupAffiliations||[]))].sort();
+  const continuities=[...new Set(state.characters.flatMap(person=>(person.versions||[]).map(version=>version.continuity)).filter(Boolean))].sort();
+  const versions=state.characterVersions||[];
+  $('#power-filter').innerHTML='<option value="">All powers</option>'+powerOptions.map(value=>`<option>${esc(value)}</option>`).join('');
+  $('#team-filter').innerHTML='<option value="">All teams</option>'+teams.map(value=>`<option>${esc(value)}</option>`).join('');
+  $('#continuity-filter').innerHTML='<option value="">All continuities</option>'+continuities.map(value=>`<option>${esc(value)}</option>`).join('');
+  $('#version-filter').innerHTML='<option value="">All versions</option>'+versions.map(value=>`<option value="${esc(value.id)}">${esc(value.name)} · ${esc(value.continuity)}</option>`).join('');
 }
 
 function screenCard(m){
@@ -1121,6 +1180,10 @@ async function loadConnectedCatalog(){
     renderStorylines();
     renderMediaShelf();
     renderRecommendations();
+    populateCharacterFilters();
+    renderUniverseGraph();
+    populateCharacterFilters();
+    renderUniverseGraph();
   }catch(error){
     $('#screen-grid').innerHTML=
       `<div class="error-state">${esc(error.message)} · Restart the server to load the expanded catalog.</div>`;
@@ -1206,6 +1269,24 @@ renderAll=function(){
 $('#kind-filter').addEventListener('change',e=>{
   state.characterKind=e.target.value;
   renderCharacterDirectory();
+});
+
+for(const [id,key] of [['power-filter','characterPower'],['team-filter','characterTeam'],['media-filter','characterMedia'],['continuity-filter','characterContinuity'],['version-filter','characterVersion']]){
+  document.querySelector(`#${id}`).addEventListener('change',event=>{
+    state[key]=event.target.value;
+    renderCharacterDirectory();
+  });
+}
+
+for(const id of ['graph-root','graph-type','graph-universe','graph-continuity']){
+  document.querySelector(`#${id}`).addEventListener('change',renderUniverseGraph);
+}
+$('#graph-search').addEventListener('input',renderUniverseGraph);
+$('#graph-toggle-connections').addEventListener('click',event=>{
+  const expanded=event.currentTarget.getAttribute('aria-pressed')==='true';
+  event.currentTarget.setAttribute('aria-pressed',String(!expanded));
+  event.currentTarget.textContent=expanded?'Expand connections':'Collapse connections';
+  renderUniverseGraph();
 });
 
 $('#character-sort').addEventListener('change',e=>{
@@ -1412,6 +1493,52 @@ function renderAtlas(){
 
   $('#world-grid').innerHTML=worlds.map(worldCard).join('')
     ||'<div class="loading">No worlds match this universe.</div>';
+  renderUniverseGraph();
+}
+
+function renderUniverseGraph(){
+  const host=$('#universe-graph');
+  if(!host||!window.PanelVerseCharacterIntelligence)return;
+  const continuitySelect=$('#graph-continuity');
+  const continuityValues=[...new Set([
+      ...(state.characterVersions||[]).map(item=>item.continuity),
+      ...state.characters.flatMap(person=>(person.relationships||[]).map(item=>item.continuity))
+    ].filter(Boolean))].sort();
+  const continuitySignature=continuityValues.join('|');
+  if(continuitySelect.dataset.signature!==continuitySignature){
+    const previous=continuitySelect.value;
+    continuitySelect.innerHTML='<option>All continuities</option>'+continuityValues.map(value=>`<option>${esc(value)}</option>`).join('');
+    continuitySelect.dataset.signature=continuitySignature;
+    if(continuityValues.includes(previous))continuitySelect.value=previous;
+  }
+  const rootSelect=$('#graph-root');
+  if(Number(rootSelect.dataset.count)!==state.characters.length){
+    const previous=rootSelect.value;
+    rootSelect.innerHTML=state.characters.map(person=>`<option value="${esc(person.id)}">${esc(person.name)} · ${esc(person.universe)}</option>`).join('');
+    rootSelect.dataset.count=String(state.characters.length);
+    rootSelect.value=state.characters.some(person=>person.id===previous)?previous:state.characters.some(person=>person.id==='batman')?'batman':state.characters[0]?.id||'';
+  }
+  const rootId=$('#graph-root').value||state.characters[0]?.id;
+  const relationshipType=$('#graph-type').value;
+  const universe=$('#graph-universe').value;
+  const continuity=$('#graph-continuity').value;
+  const query=$('#graph-search').value.trim();
+  const collapsed=$('#graph-toggle-connections').getAttribute('aria-pressed')==='false';
+  const html=collapsed?'<p class="graph-empty">Connections are collapsed. Expand them to explore linked records.</p>':window.PanelVerseCharacterIntelligence.renderGraph({
+    characters:state.characters,
+    comics:state.comics,
+    movies:state.movies,
+    teams:state.teams,
+    rootId,
+    relationshipType,
+    universe,
+    continuity,
+    query
+  });
+  host.innerHTML=html;
+  const reset=window.PanelVerseCharacterIntelligence.bindGraphPanZoom(host);
+  $('#graph-reset').onclick=()=>{if(reset)reset();$('#graph-search').value='';$('#graph-type').selectedIndex=0;$('#graph-universe').selectedIndex=0;$('#graph-continuity').selectedIndex=0;renderUniverseGraph();};
+  $('#graph-status').textContent=`${state.characters.length} character profiles · relationships are continuity-labelled where recorded.`;
 }
 
 async function loadAtlasCatalog(){

@@ -27,25 +27,148 @@
       "occupation": "Photographer, scientist",
       "species": "Human (altered by a radioactive spider bite)",
       "personality": "Witty, resourceful, and guided by responsibility",
-      "strengths": ["Scientific problem solving", "Improvisation", "Resilience"],
-      "weaknesses": ["Human-level vulnerability", "Limited resources", "Personal obligations"],
-      "equipment": ["Web-shooters (version-dependent)"],
+      "strengths": [
+        "Scientific problem solving",
+        "Improvisation",
+        "Resilience"
+      ],
+      "weaknesses": [
+        "Human-level vulnerability",
+        "Limited resources",
+        "Personal obligations"
+      ],
+      "equipment": [
+        "Web-shooters (version-dependent)"
+      ],
       "relationships": [
-        {"type":"Family","name":"Aunt May","continuity":"Earth-616"},
-        {"type":"Ally","name":"Mary Jane Watson","continuity":"Earth-616"},
-        {"type":"Team member","name":"Avengers","continuity":"Earth-616"},
-        {"type":"Rival","name":"Green Goblin","characterId":"green-goblin","continuity":"Earth-616"}
+        {
+          "type": "Family",
+          "name": "Aunt May",
+          "continuity": "Earth-616"
+        },
+        {
+          "type": "Ally",
+          "name": "Mary Jane Watson",
+          "continuity": "Earth-616"
+        },
+        {
+          "type": "Team member",
+          "name": "Avengers",
+          "continuity": "Earth-616"
+        },
+        {
+          "type": "Rival",
+          "name": "Green Goblin",
+          "characterId": "green-goblin",
+          "continuity": "Earth-616"
+        }
       ],
       "appearances": [
-        {"type":"Comic","title":"Amazing Fantasy #15","year":1962,"role":"First appearance"},
-        {"type":"Film","title":"Spider-Man","year":2002,"role":"Peter Parker / Spider-Man"},
-        {"type":"Film","title":"Spider-Man: Far From Home","year":2019,"role":"Peter Parker / Spider-Man"}
+        {
+          "type": "Comic",
+          "title": "Amazing Fantasy #15",
+          "year": 1962,
+          "role": "First appearance"
+        },
+        {
+          "type": "Film",
+          "title": "Spider-Man",
+          "year": 2002,
+          "role": "Peter Parker / Spider-Man"
+        },
+        {
+          "type": "Film",
+          "title": "Spider-Man: Far From Home",
+          "year": 2019,
+          "role": "Peter Parker / Spider-Man"
+        }
       ],
-      "attributes": [{"label":"Strength","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Speed","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Durability","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Intelligence","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Combat skills","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Energy projection","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Agility","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Stamina","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Defense","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Technology","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Magic","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Leadership","rating":null,"note":"No comparable, sourced canonical rating recorded."}],
+      "attributes": [
+        {
+          "label": "Strength",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Speed",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Durability",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Intelligence",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Combat skills",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Energy projection",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Agility",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Stamina",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Defense",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Technology",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Magic",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Leadership",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        }
+      ],
       "versions": [
-        {"id":"spider-man-616","name":"Peter Parker","medium":"Comics","continuity":"Earth-616","summary":"Mainstream Marvel comics incarnation. This record does not assert numerical power rankings."},
-        {"id":"spider-man-film-2002","name":"Peter Parker","medium":"Live action","continuity":"Raimi films","actor":"Tobey Maguire","summary":"Film portrayal in the 2002 Spider-Man continuity."},
-        {"id":"spider-man-mcu","name":"Peter Parker","medium":"Live action","continuity":"Marvel Cinematic Universe","actor":"Tom Holland","summary":"Film portrayal in the Marvel Cinematic Universe."}
+        {
+          "id": "spider-man-616",
+          "name": "Peter Parker",
+          "medium": "Comics",
+          "continuity": "Earth-616",
+          "summary": "Mainstream Marvel comics incarnation. This record does not assert numerical power rankings."
+        },
+        {
+          "id": "spider-man-film-2002",
+          "name": "Peter Parker",
+          "medium": "Live action",
+          "continuity": "Raimi films",
+          "actor": "Tobey Maguire",
+          "summary": "Film portrayal in the 2002 Spider-Man continuity."
+        },
+        {
+          "id": "spider-man-mcu",
+          "name": "Peter Parker",
+          "medium": "Live action",
+          "continuity": "Marvel Cinematic Universe",
+          "actor": "Tom Holland",
+          "summary": "Film portrayal in the Marvel Cinematic Universe."
+        }
       ]
     },
     {
@@ -99,23 +222,135 @@
       "occupation": "Detective, philanthropist",
       "species": "Human",
       "personality": "Driven, analytical, guarded, and disciplined",
-      "strengths": ["Detective work", "Preparation", "Martial arts training"],
-      "weaknesses": ["Human physiology", "Limited by available preparation", "Personal trauma"],
-      "equipment": ["Batsuit", "Utility belt", "Batmobile (varies by continuity)"],
+      "strengths": [
+        "Detective work",
+        "Preparation",
+        "Martial arts training"
+      ],
+      "weaknesses": [
+        "Human physiology",
+        "Limited by available preparation",
+        "Personal trauma"
+      ],
+      "equipment": [
+        "Batsuit",
+        "Utility belt",
+        "Batmobile (varies by continuity)"
+      ],
       "relationships": [
-        {"type":"Ally","name":"Alfred Pennyworth","continuity":"Core comics"},
-        {"type":"Mentor","name":"Robin","continuity":"Core comics; identity varies by era"},
-        {"type":"Enemy","name":"The Joker","characterId":"joker","continuity":"Core comics"},
-        {"type":"Teammate","name":"Justice League","continuity":"Core comics"}
+        {
+          "type": "Ally",
+          "name": "Alfred Pennyworth",
+          "continuity": "Core comics"
+        },
+        {
+          "type": "Mentor",
+          "name": "Robin",
+          "continuity": "Core comics; identity varies by era"
+        },
+        {
+          "type": "Enemy",
+          "name": "The Joker",
+          "characterId": "joker",
+          "continuity": "Core comics"
+        },
+        {
+          "type": "Teammate",
+          "name": "Justice League",
+          "continuity": "Core comics"
+        }
       ],
       "appearances": [
-        {"type":"Comic","title":"Detective Comics #27","year":1939,"role":"First appearance"},
-        {"type":"Animated film","title":"Batman: Year One","year":2011,"role":"Bruce Wayne / Batman"}
+        {
+          "type": "Comic",
+          "title": "Detective Comics #27",
+          "year": 1939,
+          "role": "First appearance"
+        },
+        {
+          "type": "Animated film",
+          "title": "Batman: Year One",
+          "year": 2011,
+          "role": "Bruce Wayne / Batman"
+        }
       ],
-      "attributes": [{"label":"Strength","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Speed","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Durability","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Intelligence","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Combat skills","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Energy projection","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Agility","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Stamina","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Defense","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Technology","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Magic","rating":null,"note":"No comparable, sourced canonical rating recorded."},{"label":"Leadership","rating":null,"note":"No comparable, sourced canonical rating recorded."}],
+      "attributes": [
+        {
+          "label": "Strength",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Speed",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Durability",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Intelligence",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Combat skills",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Energy projection",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Agility",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Stamina",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Defense",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Technology",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Magic",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        },
+        {
+          "label": "Leadership",
+          "rating": null,
+          "note": "No comparable, sourced canonical rating recorded."
+        }
+      ],
       "versions": [
-        {"id":"batman-prime-earth","name":"Bruce Wayne","medium":"Comics","continuity":"Prime Earth / mainline comics","summary":"Mainline comic incarnation; traits vary by era and story."},
-        {"id":"batman-year-one-animated","name":"Bruce Wayne","medium":"Animated film","continuity":"DC animated film: Year One","summary":"Animated portrayal in Batman: Year One (2011)."}
+        {
+          "id": "batman-prime-earth",
+          "name": "Bruce Wayne",
+          "medium": "Comics",
+          "continuity": "Prime Earth / mainline comics",
+          "summary": "Mainline comic incarnation; traits vary by era and story."
+        },
+        {
+          "id": "batman-year-one-animated",
+          "name": "Bruce Wayne",
+          "medium": "Animated film",
+          "continuity": "DC animated film: Year One",
+          "summary": "Animated portrayal in Batman: Year One (2011)."
+        }
       ]
     },
     {
@@ -424,6 +659,842 @@
         "Apokolips",
         "Darkseid forces"
       ]
+    },
+    {
+      "id": "iron-man",
+      "name": "Iron Man",
+      "aliases": [
+        "Golden Avenger"
+      ],
+      "identity": "Tony Stark",
+      "universe": "Marvel",
+      "kind": "Hero",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Tales of Suspense #39 (1963)",
+      "summary": "Inventor Tony Stark operates powered armor as Iron Man.",
+      "powers": [
+        "Powered armor",
+        "Flight (armor-assisted)",
+        "Repulsor technology"
+      ],
+      "strengths": [
+        "Engineering and invention",
+        "Tactical analysis",
+        "Adaptable armor systems"
+      ],
+      "weaknesses": [
+        "Armor systems depend on power and integrity",
+        "Human vulnerabilities outside the armor"
+      ],
+      "equipment": [
+        "Iron Man armor (models vary by continuity)"
+      ],
+      "groupAffiliations": [
+        "Avengers"
+      ],
+      "connections": [
+        "Pepper Potts",
+        "James Rhodes",
+        "Avengers"
+      ],
+      "relationships": [
+        {
+          "type": "Team membership",
+          "name": "Avengers",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "Tales of Suspense #39",
+          "year": 1963,
+          "role": "First appearance",
+          "continuity": "Marvel comics",
+          "sourceUrl": "https://www.marvel.com/comics/issue/11280/tales_of_suspense_1959_39"
+        }
+      ],
+      "publisherUrl": "https://www.marvel.com/characters/iron-man-tony-stark",
+      "sourceReferences": [
+        {
+          "provider": "Marvel",
+          "url": "https://www.marvel.com/characters/iron-man-tony-stark",
+          "verification": "primary-source"
+        },
+        {
+          "provider": "Marvel Comics",
+          "url": "https://www.marvel.com/comics/issue/11280/tales_of_suspense_1959_39",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "aliases": [
+        "Thor Odinson",
+        "God of Thunder"
+      ],
+      "identity": "Thor Odinson",
+      "universe": "Marvel",
+      "kind": "Hero",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Journey into Mystery #83 (1962)",
+      "summary": "The Marvel comics character Thor is an Asgardian hero associated with thunder and Mjolnir.",
+      "powers": [
+        "Asgardian physiology",
+        "Weather and lightning (depiction varies by continuity)",
+        "Flight with Mjolnir in many portrayals"
+      ],
+      "strengths": [
+        "Combat experience",
+        "Asgardian resilience"
+      ],
+      "weaknesses": [],
+      "equipment": [
+        "Mjolnir (version-dependent)"
+      ],
+      "groupAffiliations": [
+        "Avengers",
+        "Asgard"
+      ],
+      "connections": [
+        "Loki",
+        "Odin",
+        "Avengers"
+      ],
+      "relationships": [
+        {
+          "type": "Family",
+          "name": "Loki",
+          "characterId": "loki",
+          "continuity": "Marvel comics"
+        },
+        {
+          "type": "Team membership",
+          "name": "Avengers",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "Journey into Mystery #83",
+          "year": 1962,
+          "role": "First appearance",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "publisherUrl": "https://www.marvel.com/characters/thor-thor-odinson",
+      "sourceReferences": [
+        {
+          "provider": "Marvel",
+          "url": "https://www.marvel.com/characters/thor-thor-odinson",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "hulk",
+      "name": "Hulk",
+      "aliases": [
+        "The Hulk"
+      ],
+      "identity": "Bruce Banner",
+      "universe": "Marvel",
+      "kind": "Hero",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "The Incredible Hulk #1 (1962)",
+      "summary": "Scientist Bruce Banner transforms into the Hulk after exposure to gamma radiation; personality and control vary across stories.",
+      "powers": [
+        "Gamma-powered strength",
+        "Durability",
+        "Regeneration (portrayal varies)"
+      ],
+      "strengths": [
+        "Exceptional physical power",
+        "Resilience"
+      ],
+      "weaknesses": [
+        "Control and transformation conditions vary by story"
+      ],
+      "equipment": [],
+      "groupAffiliations": [
+        "Avengers"
+      ],
+      "connections": [
+        "Betty Ross",
+        "Rick Jones",
+        "Avengers"
+      ],
+      "relationships": [
+        {
+          "type": "Rival",
+          "name": "Thor",
+          "characterId": "thor",
+          "continuity": "Marvel comics"
+        },
+        {
+          "type": "Team membership",
+          "name": "Avengers",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "The Incredible Hulk #1",
+          "year": 1962,
+          "role": "First appearance",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "publisherUrl": "https://www.marvel.com/characters/hulk-bruce-banner",
+      "sourceReferences": [
+        {
+          "provider": "Marvel",
+          "url": "https://www.marvel.com/characters/hulk-bruce-banner",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "black-widow",
+      "name": "Black Widow",
+      "aliases": [
+        "Natasha Romanoff",
+        "Natasha Romanova"
+      ],
+      "identity": "Natasha Romanoff",
+      "universe": "Marvel",
+      "kind": "Hero",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Tales of Suspense #52 (1964)",
+      "summary": "Natasha Romanoff is a highly trained spy and longtime Marvel hero; details vary among comic and screen continuities.",
+      "powers": [],
+      "abilities": [
+        "Espionage",
+        "Martial arts",
+        "Marksmanship"
+      ],
+      "strengths": [
+        "Stealth",
+        "Investigation",
+        "Close-quarters training"
+      ],
+      "weaknesses": [
+        "Human physical limits"
+      ],
+      "equipment": [
+        "Widow's Bite (equipment varies by version)"
+      ],
+      "groupAffiliations": [
+        "Avengers"
+      ],
+      "connections": [
+        "Clint Barton",
+        "Avengers"
+      ],
+      "relationships": [
+        {
+          "type": "Team membership",
+          "name": "Avengers",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "Tales of Suspense #52",
+          "year": 1964,
+          "role": "First appearance",
+          "continuity": "Marvel comics",
+          "sourceUrl": "https://www.marvel.com/comics/discover/291/avenging_women"
+        }
+      ],
+      "publisherUrl": "https://www.marvel.com/characters/black-widow-natasha-romanoff",
+      "sourceReferences": [
+        {
+          "provider": "Marvel",
+          "url": "https://www.marvel.com/characters/black-widow-natasha-romanoff",
+          "verification": "primary-source"
+        },
+        {
+          "provider": "Marvel Comics",
+          "url": "https://share.marvel.com/comics/discover/291/avenging-women",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "wolverine",
+      "name": "Wolverine",
+      "aliases": [
+        "Logan",
+        "James Howlett"
+      ],
+      "identity": "James Howlett (commonly known as Logan)",
+      "universe": "Marvel",
+      "kind": "Hero",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "The Incredible Hulk #180 (cameo, 1974); #181 (full appearance)",
+      "summary": "A mutant associated with a regenerative healing factor, heightened senses, and retractable claws; history differs by continuity.",
+      "powers": [
+        "Healing factor",
+        "Enhanced senses",
+        "Retractable claws"
+      ],
+      "strengths": [
+        "Tracking",
+        "Combat experience",
+        "Recovery"
+      ],
+      "weaknesses": [
+        "Can be injured; healing is not immunity"
+      ],
+      "equipment": [
+        "Adamantium-laced skeleton in many comic portrayals"
+      ],
+      "groupAffiliations": [
+        "X-Men"
+      ],
+      "connections": [
+        "X-Men",
+        "Jean Grey"
+      ],
+      "relationships": [
+        {
+          "type": "Team membership",
+          "name": "X-Men",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "The Incredible Hulk #180–181",
+          "year": 1974,
+          "role": "Cameo in #180; full appearance in #181",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "publisherUrl": "https://www.marvel.com/characters/wolverine-james-howlett",
+      "sourceReferences": [
+        {
+          "provider": "Marvel",
+          "url": "https://www.marvel.com/characters/wolverine-james-howlett",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "aliases": [
+        "Merc with a Mouth"
+      ],
+      "identity": "Wade Wilson",
+      "universe": "Marvel",
+      "kind": "Antihero",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "The New Mutants #98 (1991)",
+      "summary": "Wade Wilson is a mercenary antihero known for dark humor; characterization and healing vary by story.",
+      "powers": [
+        "Accelerated healing (portrayal varies)"
+      ],
+      "abilities": [
+        "Weapons training",
+        "Unpredictable combat style"
+      ],
+      "strengths": [
+        "Resilience",
+        "Improvisation"
+      ],
+      "weaknesses": [
+        "Healing is not immunity",
+        "Unpredictability can undermine plans"
+      ],
+      "equipment": [
+        "Weapons vary by appearance"
+      ],
+      "groupAffiliations": [],
+      "connections": [
+        "Wolverine"
+      ],
+      "relationships": [
+        {
+          "type": "Rival",
+          "name": "Wolverine",
+          "characterId": "wolverine",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "The New Mutants #98",
+          "year": 1991,
+          "role": "First appearance",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "publisherUrl": "https://www.marvel.com/characters/deadpool-wade-wilson",
+      "sourceReferences": [
+        {
+          "provider": "Marvel",
+          "url": "https://www.marvel.com/characters/deadpool-wade-wilson",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "doctor-strange",
+      "name": "Doctor Strange",
+      "aliases": [
+        "Stephen Strange",
+        "Sorcerer Supreme (title varies)"
+      ],
+      "identity": "Stephen Strange",
+      "universe": "Marvel",
+      "kind": "Hero",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Strange Tales #110 (1963)",
+      "summary": "Former surgeon Stephen Strange studies the mystic arts and protects Earth from supernatural threats.",
+      "powers": [
+        "Magic (training and capabilities vary by continuity)"
+      ],
+      "abilities": [
+        "Medical knowledge",
+        "Mystic arts"
+      ],
+      "strengths": [
+        "Knowledge of occult threats",
+        "Strategic spell use"
+      ],
+      "weaknesses": [
+        "Magic requires knowledge and circumstance; limits vary by story"
+      ],
+      "equipment": [
+        "Cloak of Levitation",
+        "Eye of Agamotto (version-dependent)"
+      ],
+      "groupAffiliations": [
+        "Avengers"
+      ],
+      "connections": [
+        "Wong",
+        "Avengers"
+      ],
+      "relationships": [
+        {
+          "type": "Team membership",
+          "name": "Avengers",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "Strange Tales #110",
+          "year": 1963,
+          "role": "First appearance",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "publisherUrl": "https://www.marvel.com/characters/doctor-strange-stephen-strange",
+      "sourceReferences": [
+        {
+          "provider": "Marvel",
+          "url": "https://www.marvel.com/characters/doctor-strange-stephen-strange",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "aliases": [
+        "God of Mischief"
+      ],
+      "identity": "Loki Laufeyson (identity and origin vary by continuity)",
+      "universe": "Marvel",
+      "kind": "Villain",
+      "publisher": "Marvel Comics",
+      "firstAppearance": "Journey into Mystery #85 (1962)",
+      "summary": "A Marvel character associated with sorcery, schemes, and conflict with Thor; alignment shifts across stories.",
+      "powers": [
+        "Sorcery (depiction varies)",
+        "Shapeshifting (depiction varies)"
+      ],
+      "abilities": [
+        "Deception",
+        "Strategic manipulation"
+      ],
+      "strengths": [
+        "Magic",
+        "Cunning"
+      ],
+      "weaknesses": [
+        "Plans can be disrupted by allies and rivals"
+      ],
+      "equipment": [],
+      "groupAffiliations": [],
+      "connections": [
+        "Thor",
+        "Odin"
+      ],
+      "relationships": [
+        {
+          "type": "Family",
+          "name": "Thor",
+          "characterId": "thor",
+          "continuity": "Marvel comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "Journey into Mystery #85",
+          "year": 1962,
+          "role": "First comic appearance",
+          "continuity": "Marvel comics",
+          "sourceUrl": "https://share.marvel.com/comics/discover/1048/odin"
+        }
+      ],
+      "publisherUrl": "https://www.marvel.com/characters/loki",
+      "sourceReferences": [
+        {
+          "provider": "Marvel",
+          "url": "https://www.marvel.com/characters/loki/",
+          "verification": "primary-source"
+        },
+        {
+          "provider": "Marvel Comics",
+          "url": "https://share.marvel.com/comics/discover/1048/odin",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "aquaman",
+      "name": "Aquaman",
+      "aliases": [
+        "Arthur Curry",
+        "King of Atlantis"
+      ],
+      "identity": "Arthur Curry",
+      "universe": "DC",
+      "kind": "Hero",
+      "publisher": "DC Comics",
+      "firstAppearance": "More Fun Comics #73 (1941)",
+      "summary": "Arthur Curry is the monarch of Atlantis and a founding Justice League hero in many DC continuities.",
+      "powers": [
+        "Underwater breathing",
+        "Enhanced swimming",
+        "Telepathic communication with sea life (portrayal varies)",
+        "Super strength (portrayal varies)"
+      ],
+      "strengths": [
+        "Undersea adaptability",
+        "Leadership"
+      ],
+      "weaknesses": [
+        "Abilities and limitations vary by continuity"
+      ],
+      "equipment": [
+        "Trident (version-dependent)"
+      ],
+      "groupAffiliations": [
+        "Justice League",
+        "Atlantis"
+      ],
+      "connections": [
+        "Mera",
+        "Justice League"
+      ],
+      "relationships": [
+        {
+          "type": "Team membership",
+          "name": "Justice League",
+          "continuity": "DC comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "More Fun Comics #73",
+          "year": 1941,
+          "role": "First appearance",
+          "continuity": "DC comics",
+          "sourceUrl": "https://www.dc.com/characters/aquaman"
+        }
+      ],
+      "publisherUrl": "https://www.dc.com/characters/aquaman",
+      "sourceReferences": [
+        {
+          "provider": "DC",
+          "url": "https://www.dc.com/characters/aquaman",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "green-lantern",
+      "name": "Green Lantern",
+      "aliases": [
+        "Hal Jordan (one prominent bearer)"
+      ],
+      "identity": "Multiple characters have held the mantle; version must be specified",
+      "universe": "DC",
+      "kind": "Hero",
+      "publisher": "DC Comics",
+      "firstAppearance": "Showcase #22 (1959) introduced Hal Jordan as Green Lantern",
+      "summary": "Green Lantern is a mantle held by multiple characters; this profile represents the mantle and does not merge bearer-specific histories.",
+      "powers": [
+        "Power ring constructs (bearer and continuity dependent)"
+      ],
+      "abilities": [
+        "Willpower and ring use (individual portrayal dependent)"
+      ],
+      "strengths": [
+        "Versatile ring constructs"
+      ],
+      "weaknesses": [
+        "Ring limitations vary by bearer, era, and continuity"
+      ],
+      "equipment": [
+        "Green Lantern power ring (bearer-dependent)"
+      ],
+      "groupAffiliations": [
+        "Green Lantern Corps",
+        "Justice League"
+      ],
+      "connections": [
+        "Green Lantern Corps",
+        "Justice League"
+      ],
+      "relationships": [
+        {
+          "type": "Team membership",
+          "name": "Green Lantern Corps",
+          "continuity": "DC comics; individual bearer varies"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "Showcase #22",
+          "year": 1959,
+          "role": "Hal Jordan debut as Green Lantern",
+          "continuity": "DC comics"
+        }
+      ],
+      "publisherUrl": "https://www.dc.com/characters/green-lantern",
+      "sourceReferences": [
+        {
+          "provider": "DC",
+          "url": "https://www.dc.com/characters/green-lantern-corps",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "nightwing",
+      "name": "Nightwing",
+      "aliases": [
+        "Dick Grayson"
+      ],
+      "identity": "Dick Grayson",
+      "universe": "DC",
+      "kind": "Hero",
+      "publisher": "DC Comics",
+      "firstAppearance": "As Nightwing: Tales of the Teen Titans #43 (1984)",
+      "summary": "Dick Grayson moved from his Robin identity to become Nightwing; details of the mantle differ among continuities.",
+      "powers": [],
+      "abilities": [
+        "Acrobatics",
+        "Detective work",
+        "Martial arts"
+      ],
+      "strengths": [
+        "Team leadership",
+        "Mobility",
+        "Investigation"
+      ],
+      "weaknesses": [
+        "Human physical limits"
+      ],
+      "equipment": [
+        "Escrima sticks (commonly associated; equipment varies)"
+      ],
+      "groupAffiliations": [
+        "Titans",
+        "Bat-Family"
+      ],
+      "connections": [
+        "Batman",
+        "Titans"
+      ],
+      "relationships": [
+        {
+          "type": "Mentor",
+          "name": "Batman",
+          "characterId": "batman",
+          "continuity": "DC comics"
+        },
+        {
+          "type": "Team membership",
+          "name": "Titans",
+          "continuity": "DC comics"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Comic",
+          "title": "Tales of the Teen Titans #44",
+          "year": 1984,
+          "role": "Nightwing identity debut",
+          "continuity": "DC comics"
+        }
+      ],
+      "publisherUrl": "https://www.dc.com/characters/nightwing",
+      "sourceReferences": [
+        {
+          "provider": "DC",
+          "url": "https://www.dc.com/characters/nightwing",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
+    },
+    {
+      "id": "harley-quinn",
+      "name": "Harley Quinn",
+      "aliases": [
+        "Harleen Quinzel"
+      ],
+      "identity": "Harleen Quinzel",
+      "universe": "DC",
+      "kind": "Antihero",
+      "publisher": "DC Comics",
+      "firstAppearance": "Batman: The Animated Series episode ‘Joker’s Favor’ (1992); comics debut Batman Adventures #12 (1993)",
+      "summary": "Harleen Quinzel is a former psychiatrist whose role shifts among villain, antihero, and ally across DC continuities.",
+      "powers": [],
+      "abilities": [
+        "Acrobatics",
+        "Psychology",
+        "Combat training (portrayal varies)"
+      ],
+      "strengths": [
+        "Unpredictability",
+        "Agility"
+      ],
+      "weaknesses": [
+        "Human physical limits",
+        "Choices and alliances vary by story"
+      ],
+      "equipment": [
+        "Specialized weapons vary by appearance"
+      ],
+      "groupAffiliations": [
+        "Suicide Squad (some continuities)",
+        "Gotham City Sirens (some continuities)"
+      ],
+      "connections": [
+        "The Joker",
+        "Poison Ivy"
+      ],
+      "relationships": [
+        {
+          "type": "Rival",
+          "name": "The Joker",
+          "characterId": "joker",
+          "continuity": "Continuity dependent"
+        }
+      ],
+      "appearances": [
+        {
+          "type": "Animation",
+          "title": "Batman: The Animated Series — ‘Joker’s Favor’",
+          "year": 1992,
+          "role": "Animated debut",
+          "continuity": "DC animated series"
+        },
+        {
+          "type": "Comic",
+          "title": "Batman Adventures #12",
+          "year": 1993,
+          "role": "Comics debut",
+          "continuity": "DC comics"
+        }
+      ],
+      "publisherUrl": "https://www.dc.com/characters/harley-quinn",
+      "sourceReferences": [
+        {
+          "provider": "DC",
+          "url": "https://www.dc.com/characters/harley-quinn",
+          "verification": "primary-source"
+        }
+      ],
+      "imageAsset": {
+        "url": null,
+        "provider": "PanelVerse approved artwork lookup",
+        "licenseStatus": "unverified"
+      }
     }
   ],
   "comics": [
@@ -434,7 +1505,10 @@
       "universe": "Marvel",
       "format": "Origin issue",
       "description": "A landmark first appearance and compact origin story.",
-      "publisherUrl": "https://www.marvel.com/comics/issue/16926/amazing_fantasy_1962_15"
+      "publisherUrl": "https://www.marvel.com/comics/issue/16926/amazing_fantasy_1962_15",
+      "characters": [
+        "spider-man"
+      ]
     },
     {
       "id": "batman-year-one",
@@ -443,7 +1517,10 @@
       "universe": "DC",
       "format": "Complete story",
       "description": "A grounded beginning for Batman and Jim Gordon.",
-      "publisherUrl": "https://www.dc.com/graphic-novels/batman-year-one"
+      "publisherUrl": "https://www.dc.com/graphic-novels/batman-year-one",
+      "characters": [
+        "batman"
+      ]
     },
     {
       "id": "all-star-superman",
@@ -452,7 +1529,10 @@
       "universe": "DC",
       "format": "Complete story",
       "description": "A self-contained celebration of Superman.",
-      "publisherUrl": "https://www.dc.com/graphic-novels/all-star-superman"
+      "publisherUrl": "https://www.dc.com/graphic-novels/all-star-superman",
+      "characters": [
+        "superman"
+      ]
     },
     {
       "id": "invincible-vol-1",
@@ -480,7 +1560,10 @@
       "universe": "Marvel",
       "description": "Thanos claims the Infinity Gauntlet and Earth heroes unite against him.",
       "title": "The Infinity Gauntlet",
-      "year": 1991
+      "year": 1991,
+      "characters": [
+        "thanos"
+      ]
     },
     {
       "publisherUrl": "https://www.dc.com/graphic-novels/joker",
@@ -490,7 +1573,10 @@
       "universe": "DC",
       "description": "A standalone crime story centered on the most notorious villain in Gotham.",
       "title": "Joker",
-      "year": 2008
+      "year": 2008,
+      "characters": [
+        "joker"
+      ]
     },
     {
       "creators": "Jonathan Hickman · Esad Ribić",
@@ -500,7 +1586,11 @@
       "publisherUrl": "https://www.marvel.com/comics/series/19648/secret_wars_%282015_-_present%29",
       "title": "Secret Wars",
       "year": 2015,
-      "universe": "Marvel"
+      "universe": "Marvel",
+      "characters": [
+        "spider-man",
+        "thanos"
+      ]
     },
     {
       "creators": "Marv Wolfman · George Pérez",
@@ -510,7 +1600,11 @@
       "publisherUrl": "https://www.dc.com/graphic-novels/crisis-on-infinite-earths-1985/crisis-on-infinite-earths",
       "title": "Crisis on Infinite Earths",
       "year": 1985,
-      "universe": "DC"
+      "universe": "DC",
+      "characters": [
+        "superman",
+        "flash"
+      ]
     },
     {
       "creators": "Geoff Johns · Andy Kubert",
@@ -520,7 +1614,11 @@
       "publisherUrl": "https://www.dc.com/graphic-novels/flashpoint-2011/flashpoint",
       "title": "Flashpoint",
       "year": 2011,
-      "universe": "DC"
+      "universe": "DC",
+      "characters": [
+        "flash",
+        "batman"
+      ]
     },
     {
       "creators": "Mark Millar · Steve McNiven",
@@ -530,7 +1628,11 @@
       "publisherUrl": "https://www.marvel.com/comics/series/1102/civil_war_2006",
       "title": "Civil War",
       "year": 2006,
-      "universe": "Marvel"
+      "universe": "Marvel",
+      "characters": [
+        "captain-america",
+        "iron-man"
+      ]
     },
     {
       "creators": "Dan Slott · Olivier Coipel",
@@ -550,7 +1652,11 @@
       "publisherUrl": "https://www.dc.com/graphic-novels/batman-the-dark-knight-returns",
       "title": "The Dark Knight Returns",
       "year": 1986,
-      "universe": "DC"
+      "universe": "DC",
+      "characters": [
+        "batman",
+        "superman"
+      ]
     }
   ],
   "readingPaths": [
@@ -667,7 +1773,9 @@
       "title": "Ant-Man and The Wasp: Quantumania",
       "year": 2023,
       "publisherUrl": "https://www.marvel.com/antman",
-      "characters": [],
+      "characters": [
+        "iron-man"
+      ],
       "universe": "Marvel",
       "summary": "Scott Lang and Hope van Dyne return for a journey into the Quantum Realm.",
       "cast": [
@@ -710,7 +1818,10 @@
       "publisherUrl": "https://www.dc.com/movies/justice-league-2017",
       "characters": [
         "batman",
-        "wonder-woman"
+        "wonder-woman",
+        "superman",
+        "flash",
+        "aquaman"
       ],
       "universe": "DC",
       "summary": "Batman and Wonder Woman assemble heroes to face a threat to Earth.",
@@ -731,7 +1842,9 @@
       "title": "Superman",
       "year": 2025,
       "publisherUrl": "https://www.dc.com/movies/superman-2025",
-      "characters": [],
+      "characters": [
+        "superman"
+      ],
       "universe": "DC",
       "summary": "A DC Universe feature centered on Superman and his belief in humanity.",
       "cast": [
@@ -803,7 +1916,13 @@
       "id": "avengers-infinity-war",
       "characters": [
         "thanos",
-        "spider-man"
+        "spider-man",
+        "iron-man",
+        "thor",
+        "hulk",
+        "doctor-strange",
+        "black-widow",
+        "captain-america"
       ],
       "universe": "Marvel",
       "summary": "The Avengers and their allies face Thanos as he seeks the Infinity Stones.",
@@ -827,7 +1946,12 @@
       "id": "avengers-endgame",
       "characters": [
         "thanos",
-        "spider-man"
+        "spider-man",
+        "iron-man",
+        "thor",
+        "hulk",
+        "black-widow",
+        "captain-america"
       ],
       "universe": "Marvel",
       "summary": "The remaining Avengers take a final stand after the universe-shaking events caused by Thanos.",

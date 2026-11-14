@@ -1,0 +1,32 @@
+{
+  "batman": [
+    {"type":"Enemy","name":"The Joker","characterId":"joker","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/the-joker"},
+    {"type":"Mentor","name":"Nightwing","characterId":"nightwing","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/nightwing"},
+    {"type":"Team membership","name":"Justice League","continuity":"DC comics","sourceUrl":"https://www.dc.com/teams/justice-league"},
+    {"type":"Rival","name":"Superman","characterId":"superman","continuity":"DC comics; story-dependent","sourceUrl":"https://www.dc.com/characters/superman"}
+  ],
+  "superman": [
+    {"type":"Enemy","name":"Lex Luthor","characterId":"lex-luthor","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/lex-luthor"},
+    {"type":"Enemy","name":"Darkseid","characterId":"darkseid","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/darkseid"},
+    {"type":"Team membership","name":"Justice League","continuity":"DC comics","sourceUrl":"https://www.dc.com/teams/justice-league"},
+    {"type":"Ally","name":"Wonder Woman","characterId":"wonder-woman","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/wonder-woman"}
+  ],
+  "wonder-woman": [{"type":"Team membership","name":"Justice League","continuity":"DC comics","sourceUrl":"https://www.dc.com/teams/justice-league"},{"type":"Ally","name":"Superman","characterId":"superman","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/superman"}],
+  "flash": [{"type":"Team membership","name":"Justice League","continuity":"DC comics","sourceUrl":"https://www.dc.com/teams/justice-league"}],
+  "aquaman": [{"type":"Team membership","name":"Justice League","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/aquaman"}],
+  "green-lantern": [{"type":"Team membership","name":"Justice League","continuity":"DC comics; bearer varies","sourceUrl":"https://www.dc.com/characters/green-lantern-corps"}],
+  "joker": [{"type":"Enemy","name":"Batman","characterId":"batman","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/batman"},{"type":"Rival","name":"Harley Quinn","characterId":"harley-quinn","continuity":"Continuity-dependent","sourceUrl":"https://www.dc.com/characters/harley-quinn"}],
+  "harley-quinn": [{"type":"Ally","name":"Poison Ivy","continuity":"Continuity-dependent","sourceUrl":"https://www.dc.com/characters/harley-quinn"}],
+  "lex-luthor": [{"type":"Enemy","name":"Superman","characterId":"superman","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/superman"}],
+  "darkseid": [{"type":"Enemy","name":"Superman","characterId":"superman","continuity":"DC comics","sourceUrl":"https://www.dc.com/characters/superman"}],
+  "captain-america": [{"type":"Team membership","name":"Avengers","continuity":"Marvel comics","sourceUrl":"https://www.marvel.com/teams-and-groups/avengers/in-comics"},{"type":"Rival","name":"Iron Man","characterId":"iron-man","continuity":"Civil War story context","sourceUrl":"https://www.marvel.com/teams-and-groups/avengers/in-comics"}],
+  "iron-man": [{"type":"Team membership","name":"Avengers","continuity":"Marvel comics","sourceUrl":"https://www.marvel.com/teams-and-groups/avengers/in-comics"},{"type":"Rival","name":"Captain America","characterId":"captain-america","continuity":"Civil War story context","sourceUrl":"https://www.marvel.com/teams-and-groups/avengers/in-comics"}],
+  "thor": [{"type":"Family","name":"Loki","characterId":"loki","continuity":"Marvel comics","sourceUrl":"https://www.marvel.com/characters/loki/"},{"type":"Team membership","name":"Avengers","continuity":"Marvel comics","sourceUrl":"https://www.marvel.com/teams-and-groups/avengers/in-comics"}],
+  "hulk": [{"type":"Team membership","name":"Avengers","continuity":"Marvel comics","sourceUrl":"https://www.marvel.com/teams-and-groups/avengers/in-comics"}],
+  "black-widow": [{"type":"Team membership","name":"Avengers","continuity":"Marvel comics","sourceUrl":"https://www.marvel.com/teams-and-groups/avengers/in-comics"}],
+  "doctor-strange": [{"type":"Team membership","name":"Avengers","continuity":"Some Marvel comics runs","sourceUrl":"https://www.marvel.com/teams-and-groups/avengers/in-comics"}],
+  "thanos": [{"type":"Enemy","name":"Avengers","continuity":"Marvel comics; story-dependent","sourceUrl":"https://www.marvel.com/teams-and-groups/avengers/in-comics"}],
+  "wolverine": [{"type":"Team membership","name":"X-Men","continuity":"Marvel comics","sourceUrl":"https://www.marvel.com/teams-and-groups/x-men"}],
+  "deadpool": [{"type":"Rival","name":"Wolverine","characterId":"wolverine","continuity":"Marvel comics; story-dependent","sourceUrl":"https://www.marvel.com/characters/wolverine-james-howlett"}],
+  "loki": [{"type":"Family","name":"Thor","characterId":"thor","continuity":"Marvel comics","sourceUrl":"https://www.marvel.com/characters/loki/"}]
+}
