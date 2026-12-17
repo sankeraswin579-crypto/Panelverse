@@ -3,7 +3,7 @@ name: Windows desktop release
 on:
   push:
     tags:
-      - 'desktop-v*'
+      - 'v*'
 
 permissions:
   contents: write
