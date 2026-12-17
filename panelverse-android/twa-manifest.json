@@ -20,8 +20,8 @@
     "path": "panelverse-release.keystore",
     "alias": "android"
   },
-  "appVersionName": "4.1.0",
-  "appVersionCode": 6,
+  "appVersionName": "5.0.0",
+  "appVersionCode": 7,
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://panelverse-dhu0.onrender.com/manifest.webmanifest",
@@ -48,6 +48,7 @@
   "fileHandlers": [],
   "launchHandlerClientMode": "",
   "displayOverride": [],
-  "appVersion": "4.1.0"
+  "appVersion": "5.0.0"
 }
+
 

@@ -1,4 +1,4 @@
-# 🦸 PanelVerse 4.1.0
+# 🦸 PanelVerse 5.0.0
 
 ### Explore Heroes. Discover Universes. Track Your Reading.
 
@@ -11,14 +11,14 @@ Discover comic universes, explore connected characters, organize your personal r
 
 ---
 
-## ✦ Version 4.1.0 discovery and data foundation
+## ✦ Version 5.0.0 rights-aware access foundation
 
-- Added catalog-wide search, category and universe filters, paginated results, and item detail and related-content views.
-- Added an additive PostgreSQL content entity, source, and relationship schema.
+- Added a rights-aware content access API and validated rights import pipeline.
+- Kept universal catalog discovery, category/universe filters, paginated results, and related-content views.
 - Kept the existing vanilla JavaScript app, Render backend, PostgreSQL data model, and PWA routes intact.
-- Search covers the current catalog only; complete licensed coverage, a Windows desktop app, and AI provider integration are not included.
+- Content remains information-only unless a current, verified rights record explicitly grants access.
 
-See [4.1.0 release notes](RELEASE-4.1.0.md) and [architecture documentation](docs/ARCHITECTURE.md).
+See [5.0.0 release notes](RELEASE-5.0.0.md) and [architecture documentation](docs/ARCHITECTURE.md).
 
 ## 🔐 Version 3.1.0 security upgrades
 
@@ -500,3 +500,7 @@ An evolving superhero comics discovery and reading platform, designed with a sca
 
 © 2026 PanelVerse. Independent fan discovery project.
 
+
+## Windows desktop
+
+The Electron desktop shell and automatic update workflow are documented in [desktop/README.md](desktop/README.md). NSIS updates require a published GitHub Release; portable builds do not self-update.

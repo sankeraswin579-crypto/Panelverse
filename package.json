@@ -1,17 +1,23 @@
 {
   "name": "panelverse",
-  "version": "4.1.0",
+  "version": "5.0.0",
   "private": true,
   "description": "PanelVerse superhero and comic universe explorer with revocable PostgreSQL sessions",
+  "main": "desktop/main.js",
   "scripts": {
     "start": "node backend/server.js",
     "dev": "node --watch backend/server.js",
-    "check": "node --check backend/server.js && node --check backend/tmdb-auth.js && node --check frontend/app.js && node --check frontend/character-intelligence.js && node --check frontend/discovery.js && node --check frontend/login.js && node --check backend/test/character-intelligence.test.js && node --check backend/test/tmdb-auth.test.js",
+    "desktop:dev": "electron .",
+    "desktop:dir": "electron-builder --win dir",
+    "desktop:dist": "electron-builder --win nsis portable",
+    "desktop:publish": "electron-builder --win nsis portable --publish always",
+    "check": "node --check backend/server.js && node --check backend/tmdb-auth.js && node --check frontend/app.js && node --check frontend/character-intelligence.js && node --check frontend/discovery.js && node --check frontend/login.js && node --check backend/test/character-intelligence.test.js && node --check backend/test/tmdb-auth.test.js && node --check desktop/main.js && node --check desktop/preload.js && node --check scripts/import-content-access.js && node --check scripts/run-gradle.js && node --check backend/test/content-access.test.js",
     "test": "node --test backend/test/*.test.js",
     "android:debug": "node scripts/run-gradle.js :app:assembleDebug",
     "android:bundle": "node scripts/run-gradle.js :app:bundlePlayRelease",
     "android:preflight": "node scripts/android-preflight.js",
-    "android:assetlinks": "node scripts/write-assetlinks.js"
+    "android:assetlinks": "node scripts/write-assetlinks.js",
+    "import:content-access": "node scripts/import-content-access.js"
   },
   "engines": {
     "node": ">=20"
@@ -19,7 +25,46 @@
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "dotenv": "^18.0.9",
+    "electron-updater": "^6.8.11",
     "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "electron": "^45.8.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.panelverse.desktop",
+    "productName": "PanelVerse",
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "files": [
+      "desktop/**/*",
+      "package.json"
+    ],
+    "artifactName": "${productName}-${version}-${arch}.${ext}",
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "sankeraswin579-crypto",
+        "repo": "Panelverse",
+        "releaseType": "release"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "artifactName": "${productName}-${version}-${arch}.${ext}",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "differentialPackage": true
+    }
   }
 }
-

@@ -1128,6 +1128,24 @@ async function initializeDatabase() {
     );
     CREATE INDEX IF NOT EXISTS content_relationships_from_idx ON content_relationships(from_entity, relationship_type);
     CREATE INDEX IF NOT EXISTS content_relationships_to_idx ON content_relationships(to_entity, relationship_type);
+    CREATE TABLE IF NOT EXISTS content_access (
+      content_id TEXT PRIMARY KEY,
+      access_model TEXT NOT NULL CHECK(access_model IN ('panelverse-original','public-domain','open-licensed','partner-licensed','external-official','information-only')),
+      copyright_owner TEXT NOT NULL DEFAULT '',
+      license_evidence_url TEXT,
+      permitted_usage TEXT NOT NULL DEFAULT 'metadata-only',
+      geographic_restrictions TEXT[] NOT NULL DEFAULT ARRAY['*']::text[],
+      allowed_platforms TEXT[] NOT NULL DEFAULT ARRAY[]::text[],
+      license_expires_at TIMESTAMPTZ,
+      attribution TEXT NOT NULL DEFAULT '',
+      authorized_url TEXT,
+      verification_status TEXT NOT NULL DEFAULT 'pending' CHECK(verification_status IN ('pending','verified','rejected')),
+      verified_at TIMESTAMPTZ,
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+      CHECK(license_evidence_url IS NULL OR license_evidence_url ~ '^https://'),
+      CHECK(authorized_url IS NULL OR authorized_url ~ '^https://')
+    );
+    CREATE INDEX IF NOT EXISTS content_access_expiry_idx ON content_access(license_expires_at) WHERE license_expires_at IS NOT NULL;
   `);
 
   await pool.query('DELETE FROM sessions WHERE expires_at <= NOW()');
@@ -1813,7 +1831,7 @@ async function route(req, res) {
       ok: true,
       name: 'PanelVerse API',
       database: 'connected',
-      version: '4.1.0'
+      version: '5.0.0'
     });
   }
 
@@ -2017,6 +2035,38 @@ async function route(req, res) {
 
   if (pathname.startsWith('/api/')) {
     // Public catalogue discovery.
+    if (pathname === '/api/content-access' && req.method === 'GET') {
+      const contentId = clean(url.searchParams.get('id'), 160);
+      const platform = clean(url.searchParams.get('platform'), 20) || 'web';
+      const region = clean(url.searchParams.get('region'), 8).toUpperCase() || '*';
+      if (!contentId || !['web','pwa','android','windows'].includes(platform)) {
+        return send(res, 400, { error: 'A content id and supported platform are required.' });
+      }
+      const result = await pool.query('SELECT * FROM content_access WHERE content_id=$1', [contentId]);
+      const record = result.rows[0];
+      if (!record) return send(res, 200, { data: { contentId, accessModel: 'information-only', verificationStatus: 'unlisted', allowed: false, reason: 'No verified access rights are recorded.' } });
+      const current = record.verification_status === 'verified' && (!record.license_expires_at || new Date(record.license_expires_at) > new Date());
+      const platformAllowed = record.allowed_platforms.includes('*') || record.allowed_platforms.includes(platform);
+      const regionAllowed = record.geographic_restrictions.includes('*') || (region !== '*' && record.geographic_restrictions.includes(region));
+      const allowed = current && platformAllowed && regionAllowed && record.access_model !== 'information-only';
+      return send(res, 200, { data: {
+        contentId,
+        accessModel: record.access_model,
+        copyrightOwner: record.copyright_owner,
+        licenseEvidenceUrl: record.license_evidence_url,
+        permittedUsage: record.permitted_usage,
+        geographicRestrictions: record.geographic_restrictions,
+        allowedPlatforms: record.allowed_platforms,
+        licenseExpiresAt: record.license_expires_at,
+        attribution: record.attribution,
+        verificationStatus: record.verification_status,
+        verifiedAt: record.verified_at,
+        allowed,
+        reason: !current ? 'Rights are unverified or expired.' : !platformAllowed ? 'This license does not allow access on this platform.' : !regionAllowed ? 'This license does not cover the selected region.' : !allowed ? 'This record permits metadata only.' : null,
+        authorizedUrl: allowed ? record.authorized_url : null
+      } });
+    }
+
     if (pathname === '/api/search' && req.method === 'GET') {
       const query = clean(url.searchParams.get('q'), 120);
       if (query.length < 2) return send(res, 200, { data: [], total: 0, page: 1, pageSize: 20, suggestions: [] });
@@ -2921,4 +2971,5 @@ server.on('error', error => {
 server.listen(PORT, HOST, () => {
   console.log(`PanelVerse API listening on ${HOST}:${PORT}`);
 });
+
 

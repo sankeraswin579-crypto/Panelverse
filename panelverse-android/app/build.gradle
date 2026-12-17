@@ -73,8 +73,8 @@ android {
         applicationId "com.onrender.panelverse_dhu0.twa"
         minSdkVersion 24
         targetSdkVersion 36
-        versionCode 6
-        versionName "4.1.0"
+        versionCode 7
+        versionName "5.0.0"
 
         // The name for the application
         resValue "string", "appName", twaManifest.name
@@ -246,4 +246,5 @@ dependencies {
         implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.7.4'
 
 }
+
 

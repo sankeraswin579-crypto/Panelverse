@@ -1,4 +1,4 @@
-const VERSION = 'panelverse-shell-v20';
+const VERSION = 'panelverse-shell-v21';
 
 const APP_SHELL = [
   '/',
@@ -112,4 +112,5 @@ self.addEventListener('fetch', event => {
     })()
   );
 });
+
 
