@@ -5,6 +5,25 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const initials=n=>n.split(/\s+/).map(w=>w[0]).slice(0,2).join('');
 
+const THEME_KEY='panelverse-theme';
+const themeButton=$('#theme-toggle');
+function applyTheme(theme){
+  const light=theme==='light';
+  document.documentElement.dataset.theme=light?'light':'dark';
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content',light?'#f4f5fa':'#0c1018');
+  if(themeButton){
+    themeButton.textContent=light?'☾':'☼';
+    themeButton.setAttribute('aria-label',light?'Switch to dark theme':'Switch to light theme');
+    themeButton.title=light?'Switch to dark theme':'Switch to light theme';
+  }
+}
+applyTheme(localStorage.getItem(THEME_KEY)==='light'?'light':'dark');
+themeButton?.addEventListener('click',()=>{
+  const next=document.documentElement.dataset.theme==='light'?'dark':'light';
+  localStorage.setItem(THEME_KEY,next);
+  applyTheme(next);
+});
+
 async function api(url,options={}){
   const headers=new Headers(options.headers||{});
 
@@ -170,6 +189,8 @@ function showPage(id){
 
   $('#breadcrumb-current').textContent=({
     overview:'Overview',
+    knowledge:'Universal discovery',
+    content:'Content details',
     dashboard:'Reading insights',
     characters:'Characters',
     comics:'Comics library',
@@ -180,6 +201,38 @@ function showPage(id){
 
   window.scrollTo({top:0,behavior:'smooth'});
 }
+
+let universalPage=1;
+let universalQuery='';
+async function searchUniversal(reset=true){
+  const input=$('#universal-search-input');
+  const status=$('#universal-search-status');
+  const results=$('#universal-search-results');
+  if(!input||input.value.trim().length<2){status.textContent='Enter at least two characters.';return;}
+  if(reset){universalPage=1;universalQuery=input.value.trim();results.innerHTML='';}
+  try{const history=JSON.parse(localStorage.getItem('panelverse-search-history')||'[]');const next=[universalQuery,...history.filter(item=>item!==universalQuery)].slice(0,10);localStorage.setItem('panelverse-search-history',JSON.stringify(next));}catch{}
+  status.textContent='Searching the PanelVerse catalog…';
+  try{
+    const params=new URLSearchParams({q:universalQuery,page:String(universalPage),limit:'20',type:$('#universal-type-filter').value,universe:$('#universal-universe-filter').value});
+    const response=await api('/api/search?'+params);
+    const html=response.data.map(item=>`<button class="universal-result" type="button" data-content-id="${esc(item.id)}"><span class="result-type">${esc(item.universe)} · ${esc(item.type)} · ${esc(item.continuity)}</span><strong>${esc(item.title)}</strong><span>${esc(item.summary)}</span></button>`).join('');
+    results.insertAdjacentHTML('beforeend',html);
+    status.textContent=`${response.total} catalog results${response.total?' · showing '+Math.min(universalPage*response.pageSize,response.total):''}.`;
+    $('#universal-search-more').hidden=universalPage*response.pageSize>=response.total;
+    if(!response.total&&universalPage===1)results.innerHTML='<p class="empty-state">No catalog matches. Try a broader search.</p>';
+  }catch(error){status.textContent='Search is unavailable: '+error.message;}
+}
+$('#universal-search-form')?.addEventListener('submit',event=>{event.preventDefault();searchUniversal(true);});
+$('#universal-search-more')?.addEventListener('click',()=>{universalPage++;searchUniversal(false);});
+$('#universal-search-results')?.addEventListener('click',async event=>{
+  const button=event.target.closest('[data-content-id]');if(!button)return;
+  const detail=$('#universal-content-detail');detail.innerHTML='<p class="loading">Loading catalog details…</p>';showPage('content');
+  try{
+    const response=await api('/api/content?id='+encodeURIComponent(button.dataset.contentId));const item=response.data;
+    detail.innerHTML=`<div class="page-heading"><div><span class="eyebrow">${esc(item.universe)} · ${esc(item.contentType)} · ${esc(item.continuity)}</span><h1>${esc(item.name||item.title)}</h1><p>${esc(item.summary||item.description||'No summary is available in the catalog.')}</p></div></div><section class="detail-source"><h2>Connected content</h2><div class="universal-results">${item.related.map(row=>`<button class="universal-result" type="button" data-related-id="${esc(row.id)}"><span class="result-type">${esc(row.universe)} · ${esc(row.type)}</span><strong>${esc(row.title)}</strong><span>${esc(row.summary)}</span></button>`).join('')||'<p>No catalog relationships are recorded yet.</p>'}</div></section><section class="detail-source"><h2>Sources</h2>${item.sourceReferences.length?item.sourceReferences.map(ref=>`<a href="${esc(ref.url)}" target="_blank" rel="noopener noreferrer">${esc(ref.provider||'Source reference')} ↗</a>`).join(' · '):'<p>No source references are recorded for this item.</p>'}${item.updatedAt?`<small> Catalog record updated ${esc(item.updatedAt)}</small>`:''}</section>`;
+  }catch(error){detail.innerHTML=`<p role="alert">Could not load this catalog entry: ${esc(error.message)}</p>`;}
+});
+$('#universal-content-detail')?.addEventListener('click',event=>{const button=event.target.closest('[data-related-id]');if(button){$('#universal-search-input').value=button.dataset.relatedId;$('#universal-search-results').innerHTML='';document.querySelector('[data-page="knowledge"]')?.click();universalQuery=button.dataset.relatedId;searchUniversal(true);}});
 
 function toast(message){
   const box=$('#toast');

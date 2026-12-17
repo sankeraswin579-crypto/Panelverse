@@ -1,4 +1,4 @@
-# 🦸 PanelVerse 3.1.0
+# 🦸 PanelVerse 4.1.0
 
 ### Explore Heroes. Discover Universes. Track Your Reading.
 
@@ -10,6 +10,15 @@ Discover comic universes, explore connected characters, organize your personal r
 **GitHub Repository:** https://github.com/sankeraswin579-crypto/Panelverse
 
 ---
+
+## ✦ Version 4.1.0 discovery and data foundation
+
+- Added catalog-wide search, category and universe filters, paginated results, and item detail and related-content views.
+- Added an additive PostgreSQL content entity, source, and relationship schema.
+- Kept the existing vanilla JavaScript app, Render backend, PostgreSQL data model, and PWA routes intact.
+- Search covers the current catalog only; complete licensed coverage, a Windows desktop app, and AI provider integration are not included.
+
+See [4.1.0 release notes](RELEASE-4.1.0.md) and [architecture documentation](docs/ARCHITECTURE.md).
 
 ## 🔐 Version 3.1.0 security upgrades
 
@@ -490,3 +499,4 @@ An evolving superhero comics discovery and reading platform, designed with a sca
 ---
 
 © 2026 PanelVerse. Independent fan discovery project.
+

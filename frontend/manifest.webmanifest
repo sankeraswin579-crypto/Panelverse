@@ -1,6 +1,6 @@
 {
   "id": "/",
-  "name": "PanelVerse — Superhero Universe Explorer",
+  "name": "PanelVerse 4.1 — Superhero Universe Explorer",
   "short_name": "PanelVerse",
   "description": "Discover heroes, comics, reading paths and screen adaptations across superhero universes.",
   "lang": "en",
@@ -13,3 +13,4 @@
   "categories": ["books", "entertainment", "education"],
   "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
 }
+

@@ -1094,6 +1094,42 @@ async function initializeDatabase() {
       ON reading_progress(user_id);
   `);
 
+  await pool.query(`
+    CREATE TABLE IF NOT EXISTS content_sources (
+      id BIGSERIAL PRIMARY KEY,
+      provider TEXT NOT NULL,
+      source_url TEXT NOT NULL,
+      license_status TEXT NOT NULL DEFAULT 'reference-only',
+      last_updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+      UNIQUE(provider, source_url)
+    );
+    CREATE TABLE IF NOT EXISTS content_entities (
+      id TEXT PRIMARY KEY,
+      entity_type TEXT NOT NULL CHECK(entity_type IN ('character','comic','movie','series','team','event','world','location','power','creator','franchise','issue','episode','concept','artifact','technology')),
+      universe TEXT NOT NULL CHECK(universe IN ('Marvel','DC','Independent','Other')),
+      continuity TEXT NOT NULL DEFAULT 'unspecified',
+      title TEXT NOT NULL CHECK(length(title) BETWEEN 1 AND 240),
+      summary TEXT NOT NULL DEFAULT '',
+      payload JSONB NOT NULL DEFAULT '{}'::jsonb CHECK(jsonb_typeof(payload)='object'),
+      source_id BIGINT REFERENCES content_sources(id) ON DELETE SET NULL,
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    );
+    CREATE INDEX IF NOT EXISTS content_entities_type_universe_idx ON content_entities(entity_type, universe, title);
+    CREATE INDEX IF NOT EXISTS content_entities_search_idx ON content_entities USING GIN (to_tsvector('english', title || ' ' || summary));
+    CREATE TABLE IF NOT EXISTS content_relationships (
+      id BIGSERIAL PRIMARY KEY,
+      from_entity TEXT NOT NULL REFERENCES content_entities(id) ON DELETE CASCADE,
+      to_entity TEXT NOT NULL REFERENCES content_entities(id) ON DELETE CASCADE,
+      relationship_type TEXT NOT NULL,
+      continuity TEXT NOT NULL DEFAULT 'unspecified',
+      source_id BIGINT REFERENCES content_sources(id) ON DELETE SET NULL,
+      CHECK(from_entity <> to_entity),
+      UNIQUE(from_entity, to_entity, relationship_type, continuity)
+    );
+    CREATE INDEX IF NOT EXISTS content_relationships_from_idx ON content_relationships(from_entity, relationship_type);
+    CREATE INDEX IF NOT EXISTS content_relationships_to_idx ON content_relationships(to_entity, relationship_type);
+  `);
+
   await pool.query('DELETE FROM sessions WHERE expires_at <= NOW()');
   await pool.query(
     `DELETE FROM rate_limits
@@ -1777,7 +1813,7 @@ async function route(req, res) {
       ok: true,
       name: 'PanelVerse API',
       database: 'connected',
-      version: '3.1.0'
+      version: '4.1.0'
     });
   }
 
@@ -1981,6 +2017,40 @@ async function route(req, res) {
 
   if (pathname.startsWith('/api/')) {
     // Public catalogue discovery.
+    if (pathname === '/api/search' && req.method === 'GET') {
+      const query = clean(url.searchParams.get('q'), 120);
+      if (query.length < 2) return send(res, 200, { data: [], total: 0, page: 1, pageSize: 20, suggestions: [] });
+      const page = Math.max(1, Math.min(1000, Number(url.searchParams.get('page')) || 1));
+      const pageSize = Math.max(1, Math.min(50, Number(url.searchParams.get('limit')) || 20));
+      const type = clean(url.searchParams.get('type'), 32);
+      const universe = clean(url.searchParams.get('universe'), 24);
+      const needle = query.toLowerCase();
+      const keys = ['characters','comics','movies','adaptations','teams','events','worlds','storylines'];
+      const groups = await Promise.all(keys.map(async key => ({ key, rows: await catalogRows(key) })));
+      let rows = groups.flatMap(({key, rows: items}) => items.filter(item => {
+        const itemType = key === 'characters' ? 'character' : ['movies','adaptations'].includes(key) ? 'movie' : ['events','storylines'].includes(key) ? 'event' : key.replace(/s$/, '');
+        const haystack = `${item.name || ''} ${item.title || ''} ${item.summary || ''} ${item.description || ''} ${item.kind || ''}`.toLowerCase();
+        return haystack.includes(needle) && (!type || type === 'all' || itemType === type) && (!universe || universe === 'All' || item.universe === universe);
+      }).map(item => ({ id: item.id, type: key === 'characters' ? 'character' : ['movies','adaptations'].includes(key) ? 'movie' : ['events','storylines'].includes(key) ? 'event' : key.replace(/s$/, ''), title: item.name || item.title, summary: item.summary || item.description || '', universe: item.universe || 'Other', continuity: item.continuity || 'unspecified', sourceUrl: item.publisherUrl || item.sourceUrl || null })));
+      const total = rows.length;
+      rows = rows.slice((page - 1) * pageSize, page * pageSize);
+      const suggestions = [...new Set(rows.map(row => row.title))].slice(0, 5);
+      return send(res, 200, { data: rows, total, page, pageSize, suggestions });
+    }
+
+    if (pathname === '/api/content' && req.method === 'GET') {
+      const id = clean(url.searchParams.get('id'), 160);
+      const groups = await Promise.all(Object.keys(collections).map(async route => ({ key: collections[route], rows: await catalogRows(collections[route]) })));
+      const entries = groups.flatMap(({key, rows}) => rows.map(item => ({...item, contentType: key === 'characters' ? 'character' : ['movies','adaptations'].includes(key) ? 'movie' : ['events','storylines'].includes(key) ? 'event' : key.replace(/s$/, '')})));
+      const item = entries.find(row => row.id === id);
+      if (!item) return send(res, 404, { error: 'Content item not found.' });
+      const chars = entries.filter(row => row.contentType === 'character');
+      const sameUniverse = chars.filter(row => row.universe === item.universe);
+      const queryNames = new Set([item.name, item.title, ...(item.relationships || []).map(row => row.name)].filter(Boolean).map(name => name.toLowerCase()));
+      const related = [...new Map([...sameUniverse.filter(row => row.id !== id && (queryNames.has(row.name?.toLowerCase()) || (item.team && row.team === item.team))).slice(0, 8), ...entries.filter(row => row.id !== id && row.universe === item.universe && row.contentType !== item.contentType).slice(0, 8)].map(row => [row.id, {id:row.id,type:row.contentType,title:row.name||row.title,universe:row.universe,summary:row.summary||row.description||''}])).values()];
+      return send(res, 200, {data:{...item, related, sourceReferences:item.sourceReferences||((item.publisherUrl)?[{provider:'Publisher',url:item.publisherUrl}]:[]), updatedAt:item.updatedAt||null}});
+    }
+
     const publicCollection = collections[pathname];
 
     if (req.method === 'GET' && publicCollection) {
@@ -2851,3 +2921,4 @@ server.on('error', error => {
 server.listen(PORT, HOST, () => {
   console.log(`PanelVerse API listening on ${HOST}:${PORT}`);
 });
+
